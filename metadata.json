@@ -1,0 +1,6 @@
+{
+  "name": "Pierce He",
+  "description": "Pierce He (何芃晔) builds things for the web: study tools, games, a typeface and one fictional city.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

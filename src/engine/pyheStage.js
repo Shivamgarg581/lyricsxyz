@@ -1,0 +1,1038 @@
+// @ts-nocheck
+let __bootedOnce = false;
+export function initPyheStage() {
+  if (__bootedOnce) return;
+  __bootedOnce = true;
+const G = {"r": {"d": "M29 0V-15Q46 -17 53.5 -29.0Q61 -41 61 -72V-410Q61 -433 55.0 -440.5Q49 -448 30 -449V-465L118 -499H136V-342Q164 -421 199.5 -461.0Q235 -501 278 -501Q313 -501 332.0 -484.5Q351 -468 351 -440Q351 -420 340.0 -407.0Q329 -394 311.0 -394.0Q293 -394 282.0 -405.5Q271 -417 271 -434Q271 -452 284 -465Q256 -471 229.5 -453.0Q203 -435 179.5 -397.5Q156 -360 136 -306V-72Q136 -41 143.5 -29.0Q151 -17 168 -15V0Z", "w": 369, "cx": 310.6, "cy": -434.0, "r": 40.655, "dot": "M350.73 436.37 L350.63 434.20 L350.40 431.74 L350.06 429.17 L349.60 426.61 L348.98 424.14 L348.25 421.75 L347.41 419.43 L346.45 417.18 L345.39 415.00 L344.21 412.89 L342.92 410.86 L341.52 408.89 L340.00 407.00 L338.39 405.21 L336.71 403.55 L334.96 402.03 L333.14 400.63 L331.25 399.37 L329.29 398.24 L327.25 397.25 L325.14 396.39 L322.96 395.66 L320.71 395.06 L318.39 394.60 L316.00 394.27 L313.54 394.07 L311.00 394.00 L308.27 394.07 L305.63 394.27 L303.07 394.61 L300.59 395.09 L298.19 395.70 L295.88 396.45 L293.64 397.33 L291.50 398.36 L289.43 399.51 L287.45 400.80 L285.55 402.23 L283.73 403.80 L282.00 405.50 L280.37 407.30 L278.88 409.17 L277.51 411.10 L276.27 413.10 L275.17 415.16 L274.19 417.29 L273.34 419.48 L272.63 421.74 L272.04 424.06 L271.59 426.45 L271.26 428.90 L271.07 431.42 L271.00 434.00 L271.07 436.55 L271.27 439.04 L271.60 441.48 L272.06 443.88 L272.66 446.22 L273.39 448.51 L274.30 450.73 L275.32 452.86 L276.39 454.85 L277.41 456.58 L278.46 458.22 L279.43 459.62 L280.40 460.88 L281.40 462.07 L282.46 463.20 L283.56 464.29 L284.71 465.34 L285.90 466.35 L287.13 467.31 L288.40 468.22 L289.70 469.08 L291.04 469.90 L292.41 470.66 L293.81 471.36 L295.24 472.02 L296.69 472.61 L298.17 473.15 L299.66 473.63 L301.18 474.05 L302.72 474.42 L304.26 474.72 L305.82 474.96 L307.39 475.14 L308.97 475.26 L310.55 475.31 L312.13 475.31 L313.71 475.24 L315.29 475.11 L316.86 474.92 L318.43 474.66 L319.98 474.34 L321.52 473.96 L323.05 473.52 L324.55 473.03 L326.04 472.47 L327.50 471.85 L328.94 471.17 L330.35 470.44 L331.72 469.66 L333.07 468.82 L334.38 467.92 L335.66 466.98 L336.89 465.98 L338.09 464.94 L339.24 463.85 L340.34 462.72 L341.40 461.54 L342.41 460.33 L343.37 459.07 L344.28 457.78 L345.14 456.45 L345.94 455.10 L346.69 453.71 L347.38 452.29 L348.01 450.85 L348.58 449.39 L349.09 447.91 L349.54 446.40 L349.93 444.89 L350.26 443.36 L350.50 441.82 L350.67 440.22 L350.75 438.45Z"}, "f": {"d": "M78 0V-15Q95 -17 102.5 -29.0Q110 -41 110 -72V-442Q110 -454 98 -454H38V-490H98Q110 -490 110 -502V-576Q113 -621 128 -654Q146 -693 179.0 -713.0Q212 -733 256 -733Q287 -733 310.0 -724.0Q333 -715 346.0 -700.0Q359 -685 359 -665Q359 -647 348.0 -635.0Q337 -623 318 -623Q301 -623 289.5 -634.0Q278 -645 278 -662Q278 -687 298 -698Q281 -708 258 -708Q218 -708 201.5 -674.5Q185 -641 185 -576V-502Q185 -490 197 -490H304V-454H197Q185 -454 185 -442V-72Q185 -41 192.5 -29.0Q200 -17 217 -15V0Z", "w": 334, "cx": 318.5, "cy": -663.4, "r": 40.745000000000005, "dot": "M358.09 674.45 L358.41 672.48 L358.69 670.16 L358.90 667.63 L359.00 665.00 L358.93 662.27 L358.74 659.60 L358.41 657.01 L357.96 654.49 L357.37 652.04 L356.66 649.66 L355.81 647.36 L354.83 645.12 L353.73 642.95 L352.49 640.86 L351.12 638.83 L349.63 636.88 L348.00 635.00 L346.39 633.35 L344.69 631.82 L342.92 630.41 L341.06 629.12 L339.12 627.96 L337.10 626.92 L335.00 626.00 L332.82 625.20 L330.55 624.53 L328.20 623.98 L325.78 623.55 L323.27 623.24 L320.67 623.06 L318.00 623.00 L315.42 623.07 L312.90 623.26 L310.45 623.59 L308.06 624.04 L305.74 624.63 L303.48 625.34 L301.29 626.19 L299.16 627.17 L297.10 628.27 L295.10 629.51 L293.17 630.88 L291.30 632.37 L289.50 634.00 L287.80 635.73 L286.23 637.53 L284.80 639.40 L283.51 641.34 L282.36 643.35 L281.33 645.43 L280.45 647.59 L279.70 649.81 L279.09 652.11 L278.61 654.47 L278.27 656.91 L278.07 659.42 L278.00 662.00 L278.06 664.59 L278.22 667.11 L278.50 669.55 L278.89 671.91 L279.39 674.19 L279.99 676.39 L280.71 678.52 L281.55 680.57 L282.49 682.54 L283.54 684.44 L284.70 686.25 L286.02 687.97 L287.41 689.57 L288.80 691.03 L290.06 692.27 L291.31 693.43 L292.41 694.39 L293.44 695.24 L294.46 696.03 L295.52 696.77 L296.59 697.49 L297.69 698.18 L298.80 698.83 L299.94 699.45 L301.09 700.04 L302.26 700.60 L303.44 701.12 L304.65 701.60 L305.86 702.05 L307.09 702.47 L308.33 702.84 L309.59 703.18 L310.86 703.49 L312.13 703.75 L313.42 703.97 L314.71 704.16 L316.01 704.30 L317.31 704.41 L318.62 704.47 L319.93 704.49 L321.24 704.47 L322.56 704.41 L323.87 704.31 L325.18 704.17 L326.48 703.98 L327.78 703.75 L329.08 703.48 L330.36 703.16 L331.64 702.81 L332.90 702.41 L334.16 701.97 L335.39 701.48 L336.62 700.96 L337.82 700.39 L339.01 699.79 L340.17 699.14 L341.32 698.46 L342.44 697.73 L343.53 696.97 L344.60 696.17 L345.64 695.33 L346.65 694.45 L347.63 693.55 L348.58 692.60 L349.49 691.63 L350.37 690.62 L351.22 689.59 L352.02 688.52 L352.79 687.43 L353.52 686.31 L354.20 685.16 L354.84 683.99 L355.44 682.80 L356.00 681.59 L356.51 680.37 L356.95 679.12 L357.36 677.80 L357.73 676.29Z"}, "y": {"d": "M13 -490H179V-475Q161 -475 147.0 -471.0Q133 -467 126.5 -459.5Q120 -452 124 -442L270 -75L411 -445Q412 -451 409 -456Q404 -462 396.0 -466.0Q388 -470 379.5 -472.5Q371 -475 365 -475V-490H484V-475Q464 -475 456.5 -466.0Q449 -457 443 -442L259 43Q232 111 206.0 151.5Q180 192 153.5 209.5Q127 227 97 227Q69 227 52.5 212.5Q36 198 36 177Q36 157 47.5 145.5Q59 134 77 134Q97 134 108.0 146.5Q119 159 118 178Q137 173 153.0 157.0Q169 141 186.5 111.0Q204 81 225 36L33 -452Q29 -460 25 -466Q19 -475 13 -475Z", "w": 493, "cx": 77.4, "cy": 177.7, "r": 43.275000000000006, "dot": "M50.34 -210.28 L48.83 -208.80 L47.25 -207.12 L45.69 -205.30 L44.22 -203.41 L42.91 -201.46 L41.71 -199.46 L40.62 -197.41 L39.65 -195.33 L38.80 -193.19 L38.06 -191.01 L37.43 -188.79 L36.91 -186.52 L36.51 -184.21 L36.23 -181.85 L36.06 -179.45 L36.00 -177.00 L36.06 -174.19 L36.23 -171.46 L36.53 -168.82 L36.94 -166.27 L37.47 -163.80 L38.11 -161.42 L38.88 -159.12 L39.76 -156.92 L40.75 -154.80 L41.87 -152.77 L43.10 -150.82 L44.45 -148.96 L45.92 -147.19 L47.50 -145.50 L49.31 -143.80 L51.19 -142.23 L53.15 -140.80 L55.19 -139.51 L57.31 -138.36 L59.50 -137.33 L61.77 -136.45 L64.12 -135.70 L66.54 -135.09 L69.04 -134.61 L71.62 -134.27 L74.27 -134.07 L77.00 -134.00 L79.81 -134.06 L82.53 -134.26 L85.16 -134.57 L87.69 -135.02 L90.14 -135.59 L92.49 -136.30 L94.75 -137.12 L96.92 -138.08 L98.99 -139.17 L100.98 -140.38 L102.87 -141.72 L104.67 -143.18 L106.38 -144.78 L108.00 -146.50 L109.51 -148.32 L110.90 -150.20 L112.16 -152.16 L113.31 -154.17 L114.33 -156.26 L115.18 -158.43 L115.91 -160.64 L116.52 -162.79 L117.04 -164.77 L117.49 -166.71 L117.86 -168.47 L118.17 -170.13 L118.41 -171.77 L118.57 -173.41 L118.67 -175.06 L118.72 -176.71 L118.70 -178.36 L118.63 -180.00 L118.49 -181.65 L118.30 -183.28 L118.05 -184.91 L117.74 -186.53 L117.36 -188.13 L116.93 -189.72 L116.44 -191.30 L115.89 -192.85 L115.29 -194.39 L114.62 -195.90 L113.90 -197.39 L113.12 -198.85 L112.29 -200.28 L111.40 -201.69 L110.45 -203.05 L109.45 -204.38 L108.40 -205.68 L107.30 -206.93 L106.15 -208.14 L104.95 -209.31 L103.70 -210.43 L102.41 -211.50 L101.07 -212.52 L99.70 -213.49 L98.28 -214.40 L96.82 -215.26 L95.33 -216.05 L93.81 -216.79 L92.26 -217.47 L90.68 -218.08 L89.07 -218.63 L87.44 -219.11 L85.78 -219.52 L84.11 -219.87 L82.43 -220.15 L80.74 -220.35 L79.03 -220.49 L77.32 -220.55 L75.61 -220.54 L73.90 -220.46 L72.19 -220.30 L70.49 -220.07 L68.81 -219.77 L67.13 -219.40 L65.48 -218.95 L63.84 -218.44 L62.23 -217.85 L60.65 -217.20 L59.09 -216.47 L57.58 -215.68 L56.10 -214.82 L54.67 -213.88 L53.27 -212.84 L51.85 -211.67Z"}, "i": {"d": "M52 0V-15Q69 -17 76.5 -29.0Q84 -41 84 -72V-410Q84 -433 78.0 -440.5Q72 -448 53 -449V-465L141 -499H159V-72Q159 -41 166.5 -29.0Q174 -17 191 -15V0ZM120 -599Q102 -599 89.0 -611.5Q76 -624 76 -642Q76 -660 89.0 -672.5Q102 -685 120 -685Q138 -685 151.0 -672.5Q164 -660 164 -642Q164 -624 151.0 -611.5Q138 -599 120 -599Z", "w": 247, "cx": 120, "cy": -642, "r": 44.0, "dot": "M120 599Q102 599 89.0 611.5Q76 624 76 642Q76 660 89.0 672.5Q102 685 120 685Q138 685 151.0 672.5Q164 660 164 642Q164 624 151.0 611.5Q138 599 120 599Z"}, "j": {"d": "M90 108V-450L58 -448V-467L147 -499H165V108H164Q161 141 149 165Q132 197 103.5 212.5Q75 228 39 228Q11 228 -6.0 214.5Q-23 201 -23 180Q-23 160 -11.5 150.0Q0 140 15 140Q34 140 44.5 150.5Q55 161 55 178Q55 182 54.0 188.0Q53 194 50 199Q71 198 80.5 174.5Q90 151 90 108ZM126.0 -599.0Q108 -599 95.0 -611.5Q82 -624 82.0 -642.0Q82 -660 95.0 -672.5Q108 -685 126.0 -685.0Q144 -685 157.0 -672.5Q170 -660 170.0 -642.0Q170 -624 157.0 -611.5Q144 -599 126.0 -599.0Z", "w": 258, "cx": 126, "cy": -642, "r": 44.0, "dot": "M126.0 599.0Q108 599 95.0 611.5Q82 624 82.0 642.0Q82 660 95.0 672.5Q108 685 126.0 685.0Q144 685 157.0 672.5Q170 660 170.0 642.0Q170 624 157.0 611.5Q144 599 126.0 599.0Z"}, "c": {"d": "M433 -424Q435 -404 428.5 -387.5Q422 -371 409.0 -361.5Q396 -352 376 -352Q358 -352 346.5 -363.5Q335 -375 335 -393Q335 -407 343.0 -418.5Q351 -430 365 -434Q351 -450 326.0 -460.0Q301 -470 268 -470Q223 -470 190.5 -444.5Q158 -419 140.0 -370.5Q122 -322 122 -252Q122 -185 140.0 -136.5Q158 -88 193.0 -62.5Q228 -37 279 -37Q323 -37 357.5 -57.0Q392 -77 425 -122L448 -106Q417 -49 368.5 -19.0Q320 11 255 11Q187 11 138.5 -19.0Q90 -49 64.0 -105.5Q38 -162 38 -239Q38 -298 54.0 -346.5Q70 -395 100.0 -429.5Q130 -464 173.0 -482.5Q216 -501 270 -501Q322 -501 362.5 -483.0Q403 -465 433 -424Z", "w": 464, "cx": 379.7, "cy": -394.5, "r": 44.535, "dot": "M408.75 361.61 L406.98 360.29 L405.08 359.05 L403.08 357.90 L401.00 356.85 L398.82 355.93 L396.57 355.10 L394.25 354.38 L391.86 353.74 L389.39 353.21 L386.86 352.78 L384.25 352.44 L381.57 352.19 L378.82 352.05 L376.00 352.00 L373.27 352.07 L370.62 352.27 L368.04 352.61 L365.54 353.09 L363.12 353.70 L360.77 354.45 L358.50 355.33 L356.31 356.36 L354.19 357.51 L352.15 358.80 L350.19 360.23 L348.31 361.80 L346.50 363.50 L344.80 365.31 L343.23 367.19 L341.80 369.15 L340.51 371.19 L339.36 373.31 L338.33 375.50 L337.45 377.77 L336.70 380.12 L336.09 382.54 L335.61 385.04 L335.27 387.62 L335.07 390.27 L335.00 393.00 L335.07 395.52 L335.26 398.01 L335.60 400.45 L336.06 402.85 L336.65 405.21 L337.38 407.53 L338.24 409.81 L339.23 412.04 L340.36 414.24 L341.61 416.39 L343.00 418.50 L344.50 420.53 L346.11 422.43 L347.85 424.17 L349.67 425.77 L351.52 427.25 L353.35 428.59 L355.20 429.85 L357.00 431.00 L358.80 432.04 L360.62 433.00 L362.50 433.84 L364.42 434.59 L366.36 435.26 L368.33 435.84 L370.33 436.33 L372.35 436.73 L374.38 437.03 L376.42 437.25 L378.47 437.37 L380.53 437.39 L382.58 437.33 L384.63 437.16 L386.68 436.91 L388.71 436.56 L390.72 436.11 L392.71 435.57 L394.68 434.94 L396.61 434.22 L398.52 433.40 L400.38 432.50 L402.20 431.51 L403.98 430.43 L405.70 429.27 L407.37 428.02 L408.98 426.70 L410.53 425.30 L412.01 423.83 L413.42 422.28 L414.76 420.67 L416.02 418.99 L417.20 417.25 L418.29 415.45 L419.30 413.61 L420.22 411.71 L421.04 409.76 L421.77 407.78 L422.40 405.76 L422.94 403.71 L423.37 401.64 L423.70 399.54 L423.93 397.43 L424.05 395.31 L424.07 393.18 L423.98 391.06 L423.78 388.94 L423.48 386.83 L423.08 384.74 L422.57 382.67 L421.96 380.62 L421.24 378.62 L420.43 376.65 L419.51 374.72 L418.50 372.84 L417.40 371.02 L416.21 369.26 L414.93 367.56 L413.53 365.96 L412.05 364.43 L410.46 362.99Z"}};
+const SHOTS = {"ib_dash": {"src": "img/ib_dash.webp", "w": 1180, "h": 626, "lq": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAADwAwCdASogABEAPt1cpUyopSOiMAgBEBuJZwDImCm/fXaV8FKifwwwAP7wmB8k0NzMeGjYNh6cAYo0S583d06utDKaVpaP4+/rPgarhUtVJQcJ/gAAAA=="}, "ib_analysis": {"src": "img/ib_analysis.webp", "w": 1180, "h": 626, "lq": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAABQBACdASogABEAPt1WpU2opCMiMBgMARAbiWdkM1wMiTzES/k5QiqgtPIAAP7wYmew4FNh7BuCtx7AOTKcRENlibbks5REw/fWdPXUxiMpNf2bRFESG9IoRhAAAA=="}, "ib_times": {"src": "img/ib_times.webp", "w": 1180, "h": 625, "lq": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAACQBACdASogABEAPt1ep0yopSOiMAgBEBuJaQDKtCHpN6atfH8HWGJtYpOk2QAA/u/DfLxCjvmv0fCJXLfj0e5lDQbqsA2FctnvD6xR6/wPhkTnTMbjd2XooqkPa4dC06Ts7qUwlcAAAA=="}, "celk_sheets": {"src": "img/celk_sheets.webp", "w": 1180, "h": 624, "lq": "data:image/webp;base64,UklGRl4AAABXRUJQVlA4IFIAAADwAwCdASogABEAPt1gqU4opaOiMBgIARAbiWcAAC5DNcz8LJ0FPnZgAP7yD92qRWwLuuNvMOYV7I9sB7NUx8GpTX2X1PLdbnOt03XpAHb0EYAA"}, "celk_teach": {"src": "img/celk_teach.webp", "w": 1180, "h": 627, "lq": "data:image/webp;base64,UklGRkwAAABXRUJQVlA4IEAAAAAQAwCdASogABEAPt1mrFEopSQiqAgBEBuJaQDM0BatuMAA/vDk1zBCEGlpqesoC1dZNBAWctVUWjjqy50OCAAA"}, "celk_home": {"src": "img/celk_home.webp", "w": 1180, "h": 727, "lq": "data:image/webp;base64,UklGRnQAAABXRUJQVlA4IGgAAAAwBACdASogABQAPtlWpUyoJKOiN/VYAQAbCWkAzFgQ79rGLXGGNkpaPgAA/vIn6S4N19HQR3ABqtwZRcbdRsyP45NZiv95CUAeLFJZeEEmaPfk2JM4FevjYQ/A5GEu4OpFh4TsOTSAAA=="}, "bs_home": {"src": "img/bs_home.webp", "w": 1180, "h": 725, "lq": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAAAQBQCdASogABQAPt1UqE0opCQiMBgMARAbiWgAyJgPSPBQcTYJh0RuISbGf7V3m/wAAP7x4OGwJBJsJ/XcGt6CzDSO2wjwpARX/hcGz5dPQLeyJuFeLymGg4kV0+aOdhrMoYqAlpIIi0CSaz6CKz7xFRz0OFkWZYTSMPtPQ47HAMQziMAAAA=="}, "bs_trade": {"src": "img/bs_trade.webp", "w": 1180, "h": 724, "lq": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAACQBACdASogABQAPsVQn0ynpSMiN+gA8BiJQBlABkoVb2ukRE+SaO4IonDVi1AA/vT6IJN87tPfLno7a3tZ5zV3+yCBpojFUhVPsOfjzcIM+WJebxRE9vIzRNdcTFW/lC6E673U4T9+afm+ukAAAA=="}, "bs_games": {"src": "img/bs_games.webp", "w": 1180, "h": 725, "lq": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAABQBACdASogABQAPtVYoUyoJSMiMAwBABqJZQAAW+ysX3rp0yLs6hFecg4AAP7zoGxMlkhaSAN6LubQr6mrgJAd3yz/vIsmITYkt5lnGrZDCWHnMAgrtmjiU0AAAA=="}, "type_pair": {"src": "img/type_pair.webp", "w": 1180, "h": 727, "lq": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAACwBACdASogABQAPt1cpkyopSOiMAgBEBuJaQAAYfOZKXbBjqyYna8VMxBCt0wAAP7zo/FUtfDrQ/Dk35zUpzV9iX048CyqVW/bfn21sRCQDfQXQIAAAA=="}, "type_xh": {"src": "img/type_xh.webp", "w": 1180, "h": 298, "lq": "data:image/webp;base64,UklGRkQAAABXRUJQVlA4IDgAAABQAwCdASogAAgAPt1apkyopSOiMAgBEBuJaQDE2DBhnl1wAAD+8L1mg/UpVjVVFrPLqK/rIr4AAA=="}, "grad_grid": {"src": "img/grad_grid.webp", "w": 1180, "h": 728, "lq": "data:image/webp;base64,UklGRgIBAABXRUJQVlA4IPYAAACwBQCdASogABQAPt1kqE+opaOiKAqpEBuJZgCADOAFg60UsugJToha2CMhprVWEpGutg7sO9AA/vEZbzZPzDs9umTYcTv9VYXtMYQ7P1c33ustiNHuVYloP7T+n8U0ByGp9j/t+aS9gkFIfyPbTUsEIWiULeL+T6q530Ol1TSfgsqvuTrtSXP/yFyIGqXePsHZjA/1sC+j4sBWJT7+FHWad/iF27Wi3+RUHDmSeiWZXIC1o0zssE4kc+jc7BkNrzMfjtnxdd4C3PkB13n+76ncLXIja6jZWdP9yXHoYoMvSAjXc5JJIYfGx5afeiXg8tti1v1AAAA="}, "grad_poster": {"src": "img/grad_poster.webp", "w": 1180, "h": 717, "lq": "data:image/webp;base64,UklGRpYAAABXRUJQVlA4IIoAAACwBQCdASogABMAPtVYo0yoJSMiN/VYAQAaiWoArDlBUAAu4Vr9lDVTQbtrN0jUAeJ77Q1HptAA/suJ3DUFUX+bxpGOFlDOcT+CC+5TstwEfXD5p4VDt9zK8pEQjF6yybRyEtC5IaAuiixZR/jWR/KYgMiEIOZuBy/YqoBAS9kMrXFN8tMHM+mAAAA="}, "kj_home": {"src": "img/kj_home.webp", "w": 1180, "h": 694, "lq": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAABQBACdASogABMAPt1cpkyopSOiMAgBEBuJaQAAXlUbGW8HfneIG+rNEQQAAP7yKAL7SJK4IuG/4Wzbrqp5kzFUNagS7BgNVInd+HNv7DOZAGRKAAAAAA=="}, "kj_services": {"src": "img/kj_services.webp", "w": 1180, "h": 723, "lq": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAACQBACdASogABQAPt1iqU+opSOiKAqpEBuJaQAAL6qHefI+D6AuZg2MhFaaAAAA/vIoAudEyb9SDoLleXgPzV+mqv2Ew1wU4xQPvwAA"}, "kj_airport": {"src": "img/kj_airport.webp", "w": 1180, "h": 723, "lq": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAAAwBQCdASogABQAPt1WqUyopCQiMBgMARAbiWcAUwAD0QPDkYxcqSIFGmU6AupNzn3cgAD+874Jb5UIP1Dz55UE5mmv6WCyV9eaU7+0pIKFPo9dl6f2JkWeISRnsvVz/7lb1jRngAA="}, "game_race": {"src": "img/game_race.webp", "w": 1180, "h": 708, "lq": "data:image/webp;base64,UklGRuIAAABXRUJQVlA4INYAAACwBACdASogABMAPu1qq08ppiOiMBgIATAdiUAXYAZ3XrLqsXQMuXd/rPmAaOLAAP7sDswUVpOVi2V+sw+X/qQnyDH1Mb70FdL76CKVlXKh6hYP45GZozjKhepEfH+SCQ7uBsmpLELeebNSwazDBFHMerBHdpdzgbv7ixMY3kv/SH0zVocdvCRhiE3qJDT4mPc0S14smEYbJdOFbRRNs9dTQ6nnWI9Eim/WHkKQM9Yxehz66W/HybGWBh0rrzgZb80pD2Ed1CcGoBIA+FfhHdqZVoErwAAA"}, "game_sea": {"src": "img/game_sea.webp", "w": 1180, "h": 722, "lq": "data:image/webp;base64,UklGRp4AAABXRUJQVlA4IJIAAABQBQCdASogABQAPt1iqE4opaOiMBgIARAbiUAXZRAAGhfpByq/3KDMcJ173S9+0Yt98QwA/rFqmjmp/3x1E7sLZNS4gsBSpaN5RNpnlqn+gyt1uM6oKtXNPcgak/oExX/Hu9HkhBLyoOmX/UAosMdylOmp0DeSNnnAx0sJzzRuVtwitHReiX0z0uOYtLXVY6cAAA=="}, "game_oog": {"src": "img/game_oog.webp", "w": 1180, "h": 726, "lq": "data:image/webp;base64,UklGRpoAAABXRUJQVlA4II4AAABQBQCdASogABQAPt1orVCopiQiqAgBEBuJZQDDNA8jM2nsG5Y6hgPCXqybGVlWKTXuBrQA/r5lIWL5Luiew8xvNvIPmfVZiAhf+5YDmlyouNxb0Xqstjnfrtm88qkVy4E2SbcSEgFVEqu9xg4c1UnVYeFKahzNEZ/mnhs0sosRINnug3q9zp2h5iuN3AAA"}, "game_metro": {"src": "img/game_metro.webp", "w": 1180, "h": 566, "lq": "data:image/webp;base64,UklGRpwAAABXRUJQVlA4IJAAAADQAwCdASogAA8APu1krU6ppaSiMAgBMB2JQBYdjSnoEnWaFU1RAAAA/fB/xPMVkuCT58D5zby6GE2hG5Vv7UeIaUPzEPdaMFo3tlyfw4Ze+Ng9tq7t3uRZmpSU/dkSV/OawsYlS1Xd5EWvRdkuJdAKbKV+DOz1K3JEjATGcYEiVrFvNneU0VU59VD5HCkAAAA="}};
+const PROJECTS = [
+  {t:"Scory IB",
+   d:"IB grade tracker with predicted totals and AI reports.",
+   lead:"An IB grade tracker. It turns raw scores into 1 to 7 grades as you go, keeps a live predicted total out of 45, and has Claude read your grades and diary to write a report on where the marks are heading. Teachers get a class dashboard that flags who is at risk.",
+   facts:[["Why", "I wanted to know where I stood out of 45 without redoing the maths after every test."], ["Inside", "Grade prediction, a daily diary, AI study guides, The Scory Times (a personal newspaper), a Grade Market, and trackers for CAS, the Extended Essay and TOK"], ["My part", "All of it: design, code, the AI reports and payments"], ["Now", "Live, and it installs on a phone like an app. The CAS, EE and TOK trackers are still in beta"], ["Plans", "Free, Pro and Max for students, a Class Pack for teachers"]],
+   shots:["ib_times", "ib_dash", "ib_analysis"],
+   links:[["Visit Scory IB", "https://ib.scoryib.com"]]},
+  {t:"Celk",
+   d:"A study app that quizzes you on your own notes.",
+   lead:"A study app with an attitude. Upload notes, PDFs or screenshots, and an AI tutor called K, Inmate #4207, turns them into lessons, quizzes and flashcards, then keeps asking until you get them right.",
+   facts:[["Why", "Most study apps are polite. I wanted one that keeps asking until you actually know it."], ["Inside", "Flash cells, 18 kinds of quiz, Interrogation mode, a Jailbreak exam, a Rap sheet of your weak spots, and four tones from Kind to Unhinged"], ["My part", "All of it, K included"], ["Now", "Version 0.1, early access, with a demo that needs no sign-up"], ["Recognition", "Top 5 at Future Cup, a city-level AI competition, 2026"]],
+   shots:["celk_home", "celk_teach", "celk_sheets"],
+   links:[["Visit Celk", "https://celk.scoryib.com"]]},
+  {t:"Blue Scoops",
+   d:"Money lessons and a risk-free stock market for high schoolers.",
+   lead:"Financial literacy for high schoolers. Interactive lessons, a simulated stock market that runs on virtual cash, and an AI tutor named Scoops who explains, quizzes and reviews your trades.",
+   facts:[["Why", "Most of us leave school without knowing how a stock, a loan or a budget works."], ["Inside", "Lessons, a practice market, a leaderboard, and games like Beat the Market and Meme Stock Madness"], ["Made", "In two weeks at Dartmouth Future Builders, summer 2026, by five students from three continents"], ["My part", "I built the website, and I keep it running now that the team has moved on"]],
+   credit:["A collaborative build. Dylan / HK · Felipe / Brazil · Mia / Boston · Benedetta / Dallas", "With thanks to Kwame O***** and Victoria K***** at the Dartmouth Magnuson Center, and Benjamin H***** @ Qibao Dwight High School."],
+   shots:["bs_games", "bs_trade", "bs_home"],
+   links:[["Visit Blue Scoops", "https://bluescoopsfinance.com"]]},
+  {t:"Type + Gradients",
+   d:"Two free libraries: 776 font entries, and CSS gradients.",
+   lead:"Two free libraries for people who build websites. One catalogs 776 font entries with filters, side-by-side comparison and CSS export. The other is a searchable shelf of CSS gradients you can copy in one click.",
+   facts:[["Why", "I kept losing time hunting for fonts and colours for my own projects, so I built the shelf I wanted."], ["Inside", "Filters by style, 24 curated pairings, a split-screen workbench, and one-click CSS for both"], ["My part", "Both, end to end"], ["Cost", "Free"]],
+   shots:["grad_poster", "type_pair", "grad_grid", "type_xh"],
+   links:[["Open Type Library", "https://type.scoryib.com"], ["Open Gradient Library", "https://gradients.scoryib.com"]]},
+  {t:"Games that classmates love",
+   d:"A racer, a boat, a roller coaster and a city.",
+   lead:"Four games that run in the browser, with nothing to install: a racer, a slow boat trip, a roller coaster builder and a city builder. These are the ones my classmates keep playing.",
+   facts:[["Why", "I made them for fun and shared them with my class. They kept playing, so I kept adding."], ["Grand Circuit Legends", "21 circuits, eight-car grids, and arcade, two-player, practice and season modes"], ["Shallow Sea", "A boat, a shallow sea, and what the water kept"], ["Out of Gravity", "Design, test and ride your own roller coaster"], ["Metropolis (beta)", "Lay roads, zone homes and business, reshape the coast, then drive through the city you made"]],
+   shots:["game_race", "game_sea", "game_oog", "game_metro"],
+   links:[["Play Grand Circuit Legends", "https://scoryib.com/race"], ["Play Shallow Sea", "https://scoryib.com/sea"], ["Play Out of Gravity", "https://outofgravity.scoryib.com"], ["Play Metropolis (beta)", "https://metropolis.pyhe.me"]]},
+  {t:"The Grand Peninsula",
+   d:"A fictional city with its own City Hall website.",
+   lead:"A fictional city, built in detail. It has a City Hall website with public notices, services, a newsroom, and a history that goes back to a union of four towns in 1872.",
+   facts:[["Why", "I have been building this city since I was about ten. The website is where it finally gets to look official."], ["Population", "About 8.5 million"], ["Founded", "1872, when four towns signed the Act of Union"], ["Motto", "Concordia parvae res crescunt"], ["My part", "The city, its maps and history, and the website"]],
+   shots:["kj_home", "kj_airport", "kj_services"],
+   links:[["Visit City Hall", "https://kj.pyhe.me"]]}
+];
+const ORDER = ["r","f","i","j","c","y"];
+const ANG   = {r:0,f:0,i:0,j:0,c:0,y:0};
+const stage = document.getElementById("stage"); stage.setAttribute("role","region"); stage.setAttribute("aria-label","Interactive version");
+const NS = "http://www.w3.org/2000/svg";
+const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* ---------- small helpers ---------- */
+function rng(seed){let s=seed>>>0;return()=>{s|=0;s=s+0x6D2B79F5|0;let t=Math.imul(s^s>>>15,1|s);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296}}
+const lerp=(a,b,t)=>a+(b-a)*t, clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
+const ease=t=>t<.5?4*t*t*t:1-Math.pow(-2*t+2,3)/2;
+const easeOut=t=>1-Math.pow(1-t,3);
+const back=t=>{const c1=1.25,c3=c1+1;return 1+c3*Math.pow(t-1,3)+c1*Math.pow(t-1,2)};
+const softBack=t=>{const c1=.8,c3=c1+1;return 1+c3*Math.pow(t-1,3)+c1*Math.pow(t-1,2)};
+const sstep=(a,b,x)=>{x=clamp((x-a)/(b-a),0,1);return x*x*(3-2*x)};
+function el(tag,cls,parent,z){const e=document.createElement(tag);if(cls)e.className=cls;if(z!=null)e.style.zIndex=z;(parent||stage).appendChild(e);return e}
+
+/* torn paper outline: walk once around a rounded rectangle and push every point
+   inwards by a noise that is continuous all the way round, so corners never fold over */
+function tornPath(w,h,seed,inset,amp,step){
+  const r=rng(seed), c=Math.min(inset+amp+3, Math.min(w,h)*.3), base=[];
+  const line=(x0,y0,x1,y1,nx,ny)=>{const len=Math.hypot(x1-x0,y1-y0),n=Math.max(2,Math.round(len/step));for(let i=0;i<n;i++){const t=i/n;base.push([x0+(x1-x0)*t,y0+(y1-y0)*t,nx,ny])}};
+  const arc=(cx,cy,a0)=>{const n=Math.max(3,Math.round(c*1.57/step));for(let i=0;i<n;i++){const a=a0+(i/n)*Math.PI/2;base.push([cx+Math.cos(a)*c,cy+Math.sin(a)*c,-Math.cos(a),-Math.sin(a)])}};
+  line(c,0,w-c,0,0,1); arc(w-c,c,-Math.PI/2); line(w,c,w,h-c,-1,0); arc(w-c,h-c,0);
+  line(w-c,h,c,h,0,-1); arc(c,h-c,Math.PI/2); line(0,h-c,0,c,1,0); arc(c,c,Math.PI);
+  const per=2*(w+h), waves=[[260,.42],[110,.3],[44,.18],[19,.1]].map(([l,a])=>[Math.max(1,Math.round(per/l)),a,r()*6.283]);
+  const N=base.length, pts=base.map((p,i)=>{
+    const t=i/N; let v=0; for(const [f,a,ph] of waves)v+=a*Math.sin(6.283*f*t+ph);
+    const off=inset+amp*Math.pow(clamp(v*.5+.5,0,1),1.25)+r()*amp*.07;
+    return [p[0]+p[2]*off,p[1]+p[3]*off];
+  });
+  return "M"+pts.map(p=>p[0].toFixed(1)+" "+p[1].toFixed(1)).join("L")+"Z";
+}
+/* per-sheet paper fiber texture: tileable 256x256 cotton rag grain + short cellulose fibers */
+const paperTex=(function(){
+  const s=256,cv=document.createElement("canvas");cv.width=cv.height=s;
+  const c=cv.getContext("2d"),r=rng(42),im=c.createImageData(s,s),d=im.data;
+  for(let i=0;i<d.length;i+=4){
+    const v=r();
+    if(v<.42){d[i]=46;d[i+1]=38;d[i+2]=28;d[i+3]=Math.round(r()*r()*24)}
+    else if(v<.72){d[i]=255;d[i+1]=252;d[i+2]=244;d[i+3]=Math.round(r()*r()*22)}
+  }
+  c.putImageData(im,0,0);
+  for(let i=0;i<36;i++){
+    const x=r()*s,y=r()*s,rad=14+r()*32,dark=r()<.55,a=dark?(.012+r()*.018):(.015+r()*.02);
+    for(const dx of [-s,0,s])for(const dy of [-s,0,s]){
+      if(x+dx+rad<0||x+dx-rad>s||y+dy+rad<0||y+dy-rad>s)continue;
+      const g=c.createRadialGradient(x+dx,y+dy,0,x+dx,y+dy,rad);
+      g.addColorStop(0,dark?`rgba(54,44,30,${a.toFixed(3)})`:`rgba(255,252,245,${a.toFixed(3)})`);
+      g.addColorStop(1,"rgba(0,0,0,0)");c.fillStyle=g;c.beginPath();c.arc(x+dx,y+dy,rad,0,6.283);c.fill();
+    }
+  }
+  c.lineCap="round";
+  for(let i=0;i<240;i++){
+    const x0=r()*s,y0=r()*s,ang=r()*6.283,len=4+r()*14,bend=(r()-.5)*len*.6;
+    const x1=x0+Math.cos(ang)*len,y1=y0+Math.sin(ang)*len,mx=(x0+x1)/2-Math.sin(ang)*bend,my=(y0+y1)/2+Math.cos(ang)*bend;
+    c.strokeStyle=r()<.62?`rgba(52,42,30,${(.032+r()*.055).toFixed(3)})`:`rgba(255,253,246,${(.04+r()*.065).toFixed(3)})`;
+    c.lineWidth=.5+r()*.65;
+    for(const dx of [-s,0,s])for(const dy of [-s,0,s]){
+      if(Math.max(x0,x1)+dx<-4||Math.min(x0,x1)+dx>s+4||Math.max(y0,y1)+dy<-4||Math.min(y0,y1)+dy>s+4)continue;
+      c.beginPath();c.moveTo(x0+dx,y0+dy);c.quadraticCurveTo(mx+dx,my+dy,x1+dx,y1+dy);c.stroke();
+    }
+  }
+  return cv.toDataURL();
+})();
+let uid=0;
+function paperSVG(w,h,seed,fill,opts={}){
+  const id="p"+(uid++), amp=opts.amp||Math.max(6,Math.min(w,h)*.035);
+  const rim=tornPath(w,h,seed,0,amp*.5,8), body=tornPath(w,h,seed+7,amp*.6,amp*.95,6);
+  let defs="", extra="";
+  if(opts.grid){
+    defs+=`<pattern id="${id}g" width="${opts.grid}" height="${opts.grid}" patternUnits="userSpaceOnUse"><circle cx="${opts.grid/2}" cy="${opts.grid/2}" r="${opts.grid*.06}" fill="#16161d" opacity=".18"/></pattern>`;
+    extra+=`<path d="${body}" fill="url(#${id}g)"/>`;
+  }
+  if(opts.fiber){
+    const fr=rng(seed+19), ox=Math.round(fr()*256), oy=Math.round(fr()*256), rot=Math.round(fr()*4)*90;
+    defs+=`<pattern id="${id}f" width="256" height="256" patternUnits="userSpaceOnUse" patternTransform="translate(${ox} ${oy}) rotate(${rot})"><image href="${paperTex}" width="256" height="256"/></pattern>`;
+    extra+=`<path d="${body}" fill="url(#${id}f)"/>`;
+  }
+  if(opts.shade) extra+=`<path d="${rim}" class="shade"/>`;
+  return `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">${defs?`<defs>${defs}</defs>`:""}<path d="${rim}" fill="${opts.rim||'#fff'}"/><path d="${body}" fill="${fill}"/>${extra}</svg>`;
+}
+
+/* halftone cloud: a soft haze with a square dot screen laid over it */
+function drawCloud(cv,w,h,seed){
+  if(!Number.isFinite(w)||!Number.isFinite(h)||w<1||h<1){cv._dots=[];return}
+  const dpr=Math.min(1.5,devicePixelRatio||1); cv.width=Math.max(1,Math.round(w*dpr)); cv.height=Math.max(1,Math.round(h*dpr)); cv.style.width=w+"px"; cv.style.height=h+"px";
+  const c=cv.getContext("2d"); if(!c)return; c.scale(dpr,dpr); const r=rng(seed), puffs=[];
+  const n=6+Math.floor(r()*3);
+  for(let i=0;i<n;i++){const t=(i+.5)/n, arch=Math.sin(t*Math.PI); puffs.push([w*(.17+.66*t)+(r()-.5)*w*.05, h*(.6-.05*arch+(r()-.5)*.07), h*(.15+.13*arch+r()*.05)]);}
+  const m=3+Math.floor(r()*3);
+  for(let i=0;i<m;i++){const t=.25+.5*(i+r()*.6)/m; puffs.push([w*(.2+.6*t), h*(.4-r()*.08), h*(.17+r()*.09)]);}
+  for(let i=0;i<3;i++){puffs.push([w*(.3+.4*r()), h*(.7+r()*.05), h*(.1+r()*.05)]);}
+  const ss=(a,b,x)=>{x=clamp((x-a)/(b-a),0,1);return x*x*(3-2*x)};
+  const dens=(x,y)=>{let q=1;for(const p of puffs){const d=Math.hypot(x-p[0],(y-p[1])*1.08)/p[2];q*=1-(1-ss(.45,1.25,d))}return 1-q};
+  const sc=8, sw=Math.max(1,Math.ceil(w/sc)), sh=Math.max(1,Math.ceil(h/sc)), o=document.createElement("canvas"); o.width=sw;o.height=sh;
+  const oc=o.getContext("2d"); if(!oc)return; const im=oc.createImageData(sw,sh);
+  for(let j=0;j<sh;j++)for(let i=0;i<sw;i++){const d=dens((i+.5)*sc,(j+.5)*sc),k=(j*sw+i)*4;im.data[k]=im.data[k+1]=im.data[k+2]=255;im.data[k+3]=255*.78*Math.pow(d,1.5)}
+  oc.putImageData(im,0,0); c.imageSmoothingEnabled=true; c.imageSmoothingQuality="high"; c.drawImage(o,0,0,sw*sc,sh*sc);
+  const cell=clamp(w/95,5,9); c.fillStyle="rgba(255,255,255,.8)"; const dl=cv._dots=[];
+  for(let y=cell/2;y<h;y+=cell)for(let x=cell/2;x<w;x+=cell){
+    const d=dens(x,y); if(d<.06)continue; const rad=cell*.4*Math.pow(ss(.04,.75,d),.7); c.beginPath(); c.arc(x,y,rad,0,6.283); c.fill(); if(rad>.9)dl.push([x,y,rad]);
+  }
+}
+
+/* grain */
+(function(){const s=160,cv=document.createElement("canvas");cv.width=cv.height=s;const c=cv.getContext("2d"),im=c.createImageData(s,s),r=rng(11);
+for(let i=0;i<im.data.length;i+=4){const d=r()<.62,v=d?20:255;im.data[i]=im.data[i+1]=im.data[i+2]=v;im.data[i+3]=Math.round(r()*(d?26:15))}c.putImageData(im,0,0);
+document.getElementById("grain").style.backgroundImage="url("+cv.toDataURL()+")"})();
+
+/* ---------- build elements ---------- */
+const T=[]; // tracks: {el, ox, oy, frames:[[p,{x,y,r,s,o},easeFn]]}
+function track(e,dp){const t={el:e,ox:0,oy:0,frames:[],dp:dp||0};T.push(t);return t}
+function shadowed(t){t.sh=t.el.querySelector('.sh');return t}
+
+const clouds=[0,1,2].map(i=>{const t=track(el("canvas","t cloud",stage,1),[5,9,14][i]); t.ci=i; return t});
+/* clouds drift on their own, by the clock: nearer ones a little faster; one leaving on the left comes back on the right */
+const CDR=[0,0,0];
+function cloudX(i,x){const cw=CDIM[i]?CDIM[i][0]:W, span=W+cw; x+=CDR[i]; return ((x+cw)%span+span)%span-cw}
+const papers={
+  verm: track(el("div","t paper",stage,9),9),
+  ink:  track(el("div","t paper",stage,11),11),
+  grid: track(el("div","t paper",stage,30),22),
+  trace:track(el("div","t paper",stage,31),26),
+};
+const lettersEl=el("div","",stage,10); lettersEl.id="letters"; /* over the orange sheet, under the black one and the rest, so no outline breaks up on the black */
+const letters={},dots={};
+ORDER.forEach((ch,i)=>{
+  const g=G[ch];
+  const L=el("div","t letter",lettersEl,null); L.innerHTML=`<svg viewBox="-80 -820 ${g.w+160} 1140"><path d="${g.d}" style="--n:${i}"/></svg>`; letters[ch]=track(L,15); letters[ch].fade=1;
+  try{const pth=L.querySelector("path");pth.style.setProperty("--L",Math.ceil(pth.getTotalLength())+2)}catch(e){}
+  const R=g.r*1.5, D=el("div","t dot",stage,40);
+  D.innerHTML=`<svg viewBox="${g.cx-R} ${g.cy-R} ${2*R} ${2*R}"><path transform="scale(1,-1)" d="${g.dot}"/></svg>`;
+  if(ch==="i")D.classList.add("last");
+  dots[ch]=track(D,15); dots[ch].dot=i; dots[ch].px=0; dots[ch].py=0; dots[ch].dm=0;
+});
+const heroEl=el("div","t",stage,45); heroEl.id="hero"; heroEl.innerHTML=`<h1>Pierce He</h1><p>Still working on it</p><p class="dn">Six dots, taken from r f i c j y in Scory Serif, a typeface I drew.</p>`; const hero=track(heroEl,6); hero.fade=1;
+const pnEl=el("div","t",stage,45); pnEl.id="pnote"; pnEl.innerHTML="<span>Six dots, taken from r f i c j y in Scory Serif, a typeface I drew.</span>"; const pnote=track(pnEl,8);
+const hintEl=el("div","t",stage,45); hintEl.id="hint"; hintEl.innerHTML=`<i></i><span>SCROLL</span>`; const hint=track(hintEl,6); hint.fade=1;
+const cards=PROJECTS.map((p,i)=>{const c=el("div","t card paper",stage,34+ (i%2)); c.innerHTML=`<div class="sh"></div><div class="lift"><div class="bg"></div><div class="inner"><span class="no">0${i+1}</span><h2>${p.t}</h2><p>${p.d}</p><span class="more">Read more</span></div></div>`;
+  c.tabIndex=0; c.setAttribute("role","button"); c.setAttribute("aria-label",p.t+", read more");
+  c.addEventListener("click",()=>openDetail(i)); c.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();openDetail(i)}});
+  const t=shadowed(track(c,15)); t.fade=1; return t});
+const capEl=el("div","t",stage,36); capEl.id="cap"; capEl.innerHTML=`Selected work. Most of it ships under <a href="https://scoryib.com" target="_blank" rel="noopener">Scory Studio</a>.`; const cap=track(capEl,15); cap.fade=1;
+const aboutEl=el("div","t",stage,36); aboutEl.id="about"; aboutEl.innerHTML=`<p>Hi! I'm Pierce He, a high schooler. I build things for the web: study tools, games, a typeface and one fictional city. None of it is finished, and that is what the six dots are for.</p>`; const about=track(aboutEl,6); about.fade=1;
+const ACT=[
+  ["Oct 2025","London choral festival","Went to London to sing at the Dwight global choral festival."],
+  ["Apr 2026","Founded QDSAC","Started the Qibao Dwight Student AI Committee, with two faculty advisors behind us."],
+  ["Apr 2026","SAS AI workshop, 1st place","Invited to an AI workshop at SAS, and came away with first place."],
+  ["May 2026","Dwight trustees' lunch","Invited to the Dwight trustees' lunch, where I presented my AI projects to Dr. Blake S***** of Dwight School New York."],
+  ["Summer 2026","Dartmouth Future Builders","Two weeks at Dartmouth's Future Builders program, summer 2026. Five of us built Blue Scoops there."],
+  ["Sep 2026","Student Ambassador","Became a Student Ambassador for the school."],
+  ["Sep 2026","Opening ceremony speech","Spoke to the whole school at the opening ceremony about Scory, Blue Scoops and what I learned at Dartmouth."],
+  ["Nov 2026","Future Cup, Top 5","Celk made the top five at Future Cup, a city-level AI competition."],
+  ["Nov 2026","Admissions talk","Gave the school's admissions talk to more than a hundred prospective students and parents: growing up, AI, and clubs."]
+];
+const actEl=el("div","",stage,null); actEl.id="act";
+actEl.innerHTML=`<div class="head"><div class="kick">ACTIVITY \u00b7 2025\u20132026</div><h2>Along the way</h2><p class="sub">Things I joined, started, won, or stood up and talked about.</p></div><svg aria-hidden="true">${ACT.slice(1).map(()=>"<path/>").join("")}</svg>`+
+  ACT.map((a,i)=>`<div class="star" tabindex="0" role="button" aria-label="${a[0]}: ${a[1]}"><i class="pt"></i><div class="lab"><b>${a[0]}</b><span>${a[1]}</span></div></div>`).join("")+`<div class="cap" aria-live="polite"><b></b><p></p><i class="hint">Hover or tap a star.</i></div>`;
+const actStars=[...actEl.querySelectorAll(".star")], actPaths=[...actEl.querySelectorAll("svg path")], capEl2=actEl.querySelector(".cap");
+let ACTP=[],ACTT=[],ACTH=0,actLen=[],actSel=null,actShown=-1,actLit=-1,actVis=-1,actKey="";
+let actT0=0,actHover=null; const ACT_MS=2200;
+actStars.forEach((st,i)=>{const pick=()=>{actSel=i;actKey="";pushActive=true;render(cur)};st.addEventListener("click",pick);
+  st.addEventListener("pointerenter",e=>{if(e.pointerType==="mouse"){actHover=i;actKey="";render(cur)}});
+  st.addEventListener("pointerleave",e=>{if(e.pointerType==="mouse"){actHover=null;actKey="";render(cur)}});st.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();pick()}})});
+/* each star holds still for most of its stretch of scroll; the line to the next one draws in the rest */
+const AP0=()=>S2+.016, AP1=()=>SA-.034; /* stars start once the header is fully in */
+function actPos(s,n){const P=clamp((s-AP0())/(AP1()-AP0()),0,1)*n, k=Math.min(n-1,Math.floor(P)); return [P,k,P-k]}
+function actG(s,n){ if(s<S2+.004)return 0; const [P,k,f]=actPos(s,n); return Math.min(n-1,k+(k<n-1?sstep(.6,1,f):0))/(n-1)*.86 }
+function renderAct(s){
+  const tIn=sstep(S2-.004,S2+.014,s), tOut=1-sstep(SA-.03,SA+.004,s), textO=tIn*tOut*(1-dMix);
+  /* after Activity the constellation stays on as part of the sky; on a phone it is a vertical chain, so it goes, and it steps back behind the notes */
+  const recIn=recQ>0&&recQ<1?sstep(0,.04,recQ)*(1-sstep(.96,1,recQ)):0, afterK=W<700?0:.24*(1-.55*recIn)*starK(dayF(s)); /* and it goes with the other stars before dawn */
+  const fadeX=Math.max(sstep(SA-.03,SA+.05,s), recQ>0?sstep(0,.04,Math.min(recQ,1)):0); /* the scroll waits at SH during Recognition, so finish this fade there */
+  const skyO=Math.max(textO, tIn*(s>SA?afterK+(1-afterK)*(1-fadeX):1))*(1-dMix);
+  const vis=skyO>.004?1:0; if(vis!==actVis){actEl.style.visibility=vis?"visible":"hidden";actVis=vis}
+  if(!vis)return;
+  const n=ACT.length, now=performance.now();
+  if(s<S2+.004)actSel=null;
+  const g=actG(s,n);
+  const at=i=>i/(n-1)*.86, lit=s<S2+.004?-1:Math.min(n-1,Math.floor(g/.86*(n-1)+1e-6));
+  const shown=actHover!=null?actHover:actSel!=null?actSel:Math.max(0,lit);
+  const key=skyO.toFixed(3)+"|"+(textO/Math.max(skyO,.001)).toFixed(3)+"|"+shown+"|"+g.toFixed(3);
+  if(key===actKey)return; actKey=key;
+  actEl.style.opacity=skyO.toFixed(3); actEl.style.setProperty("--lt",clamp(textO/Math.max(skyO,.001),0,1).toFixed(3));
+  actStars.forEach((st,i)=>{const a=sstep(at(i)-.06,at(i),g); st.style.opacity=(.1+.9*a).toFixed(3); st.style.pointerEvents=a>.5?"auto":"none"; st.classList.toggle("on",a>.5); st.classList.toggle("sel",i===shown&&lit>=0)});
+  actPaths.forEach((pth,i)=>{const u=clamp((g-at(i))/(at(i+1)-at(i)),0,1), L=actLen[i]||0; pth.style.strokeDashoffset=(L*(1-ease(u))).toFixed(1)});
+  capEl2.style.visibility=lit<0?"hidden":"inherit";
+  if(shown!==actShown){actShown=shown; const a=ACT[shown]; capEl2.querySelector("b").textContent=a[0]+" \u00b7 "+a[1]; capEl2.querySelector("p").textContent=a[2]; capEl2.classList.remove("swap"); void capEl2.offsetWidth; capEl2.classList.add("swap")}
+}
+const qdCv=el("canvas","",stage,2); qdCv.id="qdw"; const qdC=qdCv.getContext("2d"); let QDP=[], qdM=0, qdDirty=false, qdNarrow=false, qdCur=-1, qdWA=[1,1,1];
+const QDCAP=[["Understand","Workshops and sharing sessions, like an AI Creation Workshop and a workshop on digital citizenship this October."],
+  ["Use","QDHarness, a campus AI workspace for students and teachers. Still being built, and set to roll out school-wide."],
+  ["Build","Challenges: the AI Creation Challenge, and this winter\u2019s Art Season contest, where everyone starts from the same deliberately bad AI-made page and uses AI to make it good. A teacher gave us a billion DeepSeek tokens to run it."]];
+const qcEls=QDCAP.map(([h,t])=>{const d=el("div","qcap",stage,36); d.innerHTML=`<b>${h}</b>${t}`; return {el:d,vis:-1,lo:"",x:0,y:0}});
+const clubEl=el("div","t",stage,36); clubEl.id="club"; clubEl.innerHTML=`<div class="kick">CLUB</div><h2><i class="slot"></i>QDSAC</h2>
+<p class="lead">The student AI club at Qibao Dwight, set up in April 2026. An official club of the student union, with faculty advisors behind it.</p>\n<dl class="role"><div><dt>My role</dt><dd>Leader</dd></div></dl>
+<a class="btn" href="https://qdsac.scoryib.com" target="_blank" rel="noopener">Visit QDSAC</a>`; const club=track(clubEl,15); club.fade=1; club.byS=1;
+const b1El=el("div","t say",stage,36); b1El.id="bridge1"; b1El.innerHTML=`<p>Here is what there is so far.</p>`; const b1=track(b1El,6); b1.fade=1;
+const b2El=el("div","t say",stage,36); b2El.id="bridge2"; b2El.innerHTML=`<p><i class="slot"></i>Not everything I make <span class="e1">ships.</span><br>Some of it is a room full of people.</p>`; const b2=track(b2El,15); b2.fade=1; b2.byS=1;
+const scrim=track(document.getElementById("scrim"),0); scrim.byS=1;
+const conEl=el("div","t",stage,38); conEl.id="contact"; conEl.innerHTML=`<div class="pre">That is everything, for now. Say hello:</div><a href="mailto:pyhe.pierce@gmail.com">pyhe.pierce@gmail.com</a><div class="also"><a href="https://x.com/HappiestPeng" target="_blank" rel="me noopener">x.com/HappiestPeng</a> · <a href="https://www.xiaohongshu.com/user/profile/5b680b8d607c14000140212b" target="_blank" rel="me noopener">Xiaohongshu</a> · <a href="https://github.com/pyhe-pierce" target="_blank" rel="me noopener">GitHub</a></div><div class="also sup"><a href="https://afdian.com/item/b51b5fa8027711f29e6f52540083324c" target="_blank" rel="noopener">Support Scory on afdian</a>: <span class="pr">¥30 (a little over US$4), just the price of a sandwich.</span></div>`; const con=track(conEl,15); con.fade=1;
+const markEl=el("div","t",stage,38); markEl.id="mark"; markEl.innerHTML=`<span>pyhe</span><span class="gap"></span><span>me</span>`; const mark=track(markEl,15); mark.fade=1;
+const colEl=el("div","t",stage,38); colEl.id="colophon"; colEl.textContent="Scory Serif Regular, drawn by Pierce He"; const colo=track(colEl,15); colo.fade=1;
+const REC = [{"k": "mail", "kind": "Email · Dartmouth Future Builders", "fill": "#fffdf8", "pull": "“…the thing that impressed me most wasn't the technology. It was your willingness to listen.”", "ps": ["Hi Pengye,", "What a joy it was to read this update.", "First, thank you for taking the time to write such a thoughtful reflection. I remember your enthusiasm, curiosity and poise during Future Builders, but what stands out in your email is not just how much you've built since then, but how much you've grown as a founder.", "I spent time exploring your projects and reading through your updates, and the thing that impressed me most wasn't the technology. It was your willingness to listen. So many young founders fall in love with their ideas; far fewer fall in love with learning from their users. The stories you shared, from redesigning Scory because the bounce rate told you something was wrong, to preserving Cell Block's original experience because users already loved it, show a level of maturity that many entrepreneurs don't develop until much later. That's a skill worth protecting."], "by": "Kwame O*****", "when": "Dartmouth", "lang": "en", "tier": "fg"}, {"k": "mail", "kind": "Email · Vice Chancellor, The Dwight-Franklin School Group", "fill": "#fffdf8", "pull": "“I was also impressed by what you've done with Blue Scoops.”", "ps": ["Dear Pierce,", "It was wonderful to hear from you!", "I was also impressed by what you've done with Blue Scoops. I truly believe every high school student should graduate with a strong foundation in personal finance, so it's wonderful to see you making such a meaningful impact in that area. And congratulations on the new look for Scory—it looks fantastic!"], "by": "Dr. Blake S*****", "when": "Dwight", "lang": "en", "tier": "fg"}, {"k": "mail", "kind": "Email · Feedback on Blue Scoops", "fill": "#ffffff", "pull": "“I'm very proud of your hard work, and you have a great idea.”", "ps": ["It is very exciting to see what you are working on, and I had a chance to explore your [Blue Scoops] website.", "The website looks cool, and I'm hoping you continue to build it out some more as well. […]", "I'm very proud of your hard work, and you have a great idea. Keep working!", "Also, keep me updated."], "by": "Benjamin H*****", "when": "Humanities Lead", "lang": "en", "tier": "fg"}, {"k": "chat", "kind": "Message · College Counseling", "fill": "#ffffff", "grey": 1, "bubs": ["Wow so cool!", "I look forward to downloading [Blue Scoops]"], "by": "Cliff P*****", "when": "Sep 3", "lang": "en", "tier": "fg", "pull": "“Wow so cool!”"}, {"k": "chat", "kind": "Message · College Counseling", "fill": "var(--lilac)", "bubs": ["Great job with your questions today, Pierce", "They were clear, relevant, personal and natural. You are really a great and reliable member of the QD community", "I think I can speak for all QD teachers when I say thank you for all your help and support, we really appreciate you 👏🏻💪🏻"], "by": "Anne M*****", "when": "Sep 15", "lang": "en", "tier": "fg", "pull": "“You are really a great and reliable member of the QD community.”"}, {"k": "chat", "kind": "Messages · English Lead", "fill": "#fffdf8", "grey": 1, "bubs": [{"sep": "Apr 28"}, "Amazing [Scory] app!", {"emo": "👏👏👏", "label": "three clapping hands"}, {"sep": "Aug 18"}, "You have very good pronunciation. 👏", "That’s why I highly recommend you for this [English speech competition]."], "by": "Tiffany C*****", "when": "Apr 28 · Aug 18", "lang": "en", "tier": "fg", "pull": "“…I highly recommend you for this [English speech competition].”"}, {"k": "note", "kind": "Commendation · IB Learner Profile", "fill": "var(--paper)", "by": "Yan D*****", "when": "Sep 18, 2025", "hp": 1, "lang": "zh", "text": "特别表扬X4的两个男生：Pierce HE Pengye 何芃晔，James H***** 惠**从图书馆到Spark-Hub，都有在结伴学习，并且有礼貌地主动向上社交，大大方方地与老师沟通，成了G11/12姐姐们最爱的两个弟弟，也是老师们的团宠。请继续保持这份为人的热情、学术的执着、榜样的力量！", "kindZ": "Commendation 表扬 | IB Learner Profile IB学习者素养", "en": "A special commendation for two boys in [class] X4: Pierce HE Pengye and James H*****. From the library to the Spark-Hub, they study together, politely reach out to older students, and talk to teachers with confidence. They have become the G11/12 girls’ two favourite little brothers, and the teachers’ favourites too. Please keep this warmth towards people, this persistence in your studies, and the power of setting an example!", "tier": "bg"}, {"k": "note", "kind": "Commendation · Cooperation", "fill": "var(--paper)", "by": "Jiahe L*****", "when": "Dec 8, 2025", "hp": 0, "lang": "zh", "text": "在白先勇小说作品《岁除》学习中，积极参与文学戏剧改编，出色完成演出与分析任务，👍！", "kindZ": "Commendation 表扬 | Cooperation 合作", "en": "While we studied Pai Hsien-yung’s story <i>New Year’s Eve</i>, he threw himself into adapting it for the stage, and did an excellent job of the performance and the analysis 👍!", "tier": "bg"}, {"k": "note", "kind": "Commendation · Discipline", "fill": "var(--paper)", "by": "Jiahe L*****", "when": "Jan 7, 2026", "hp": 0, "lang": "zh", "text": "当所有人被屏幕吸引时，你成为了无手机先锋，向我们大家证明了真正的联系不需要网络，需要的是抬起眼睛、伸出双手，拥抱最最温暖的QD校园💗", "kindZ": "Commendation 表扬 | Discipline 自律", "en": "When everyone else was pulled in by their screens, you became our phone-free pioneer, and showed all of us that real connection doesn’t need a network. It needs eyes looking up and hands reaching out, to embrace the warmest QD campus of all 💗", "tier": "bg"}, {"k": "note", "kind": "Commendation · IB Learner Profile", "fill": "var(--paper)", "by": "Jiahe L*****", "when": "Jan 12, 2026", "hp": 0, "lang": "zh", "text": "在《妈妈的时间机器》方太洗碗机视频文本分析中，对影像、文案文本如何进一步深化家庭再生产劳动分配问题，提出了自己的观点，发言精彩！", "kindZ": "Commendation 表扬 | IB Learner Profile IB学习者素养", "en": "In our analysis of the FOTILE dishwasher film <i>Mum’s Time Machine</i>, he put forward his own view on how its images and copy could go further on the question of how housework is shared in a family. A brilliant contribution!", "tier": "bg"}, {"k": "note", "kind": "Commendation · Tenacity", "fill": "var(--paper)", "by": "Benjamin H*****", "when": "Jan 16, 2026", "hp": 0, "lang": "en", "text": "Pierce He Pengye demonstrated his mastery of economic supply and demand concepts in class on Friday, January 16th by winning the in-class competition. He got first place among all 30 of his classmates, which shows his hard work and clever wit. Well done, Pierce! Keep up the good work!", "kindZ": "Commendation 表扬 | Tenacity 毅力", "tier": "fg", "pull": "“He got first place among all 30 of his classmates…”"}, {"k": "note", "kind": "Commendation · Creativity", "fill": "var(--paper)", "by": "Ruixin C*****", "when": "Mar 20, 2026", "hp": 0, "lang": "zh", "text": "在个人理财的选修课活动中，认真并积极参与到课题的探讨中，在直播介绍时落落大方，把课程内容很好的传递给其他有兴趣的老师及同学，表现非常棒！", "kindZ": "Commendation 表扬 | Creativity 创新", "en": "In the personal finance elective, he took part seriously and actively in our discussions, presented with poise during the livestream, and passed the course on well to other interested teachers and students. Excellent work!", "tier": "bg"}, {"k": "note", "kind": "Commendation · Kindness", "fill": "var(--paper)", "by": "Jiahe L*****", "when": "May 11, 2026", "hp": 0, "lang": "zh", "text": "在中文课《外卖女骑手》的情景演绎中，生动再现外卖员的普遍困境，帮助归纳这个问题背后的本质原因，具有人文性关怀！", "kindZ": "Commendation 表扬 | Kindness 善良", "en": "In a role-play of the Chinese text <i>The Delivery Rider</i>, he vividly brought to life the everyday struggles of delivery workers, and helped work out the root causes behind them. Real humanistic care!", "tier": "bg"}, {"k": "note", "kind": "Commendation · Cooperation", "fill": "var(--paper)", "by": "Jiahui N*****", "when": "May 20, 2026", "hp": 0, "lang": "zh", "text": "Pierce负责策划了学生AI委员会主办的AI创意比赛，设计了精美的赛事信息网站，不仅分享自己的Scoryib项目，也带动了班级同学来参与，多重表扬～ 期待Pierce通过这个平台，继续发展，培养领导力👍", "kindZ": "Commendation 表扬 | Cooperation 合作", "en": "Pierce planned the AI creativity competition hosted by the Student AI Committee and designed a polished website for it. He shared his own Scoryib projects and brought his classmates along to take part. Praise on many counts~ I hope Pierce keeps growing through this platform and builds his leadership 👍", "tier": "fg", "pull": "“Pierce planned the AI creativity competition hosted by the Student AI Committee and designed a polished website for it.”", "pullZ": "“Pierce负责策划了学生AI委员会主办的AI创意比赛，设计了精美的赛事信息网站…”"}, {"k": "scrap", "kind": "Invitation · World Classroom", "fill": "#ffffff", "lang": "zh", "text": "Hi 同学你好，鉴于你在暑假出色的项目表现，我们将邀请你参与开学世界教室主题活动。", "by": "Qibao Dwight", "when": "Aug 2026", "kindZ": "邀请 · 世界教室", "en": "Hi, because of your outstanding project work over the summer, we would like to invite you to take part in the World Classroom event at the start of term.", "tier": "bg"}, {"k": "note", "kind": "Commendation · Creativity", "fill": "var(--paper)", "by": "Yan D*****", "when": "Sep 1, 2026", "hp": 1, "lang": "zh", "text": "何芃晔 Pierce作为新学年开学典礼中的唯一学生代表，从个体成长切入，讲述了自己从“代码小白”到<b>开发IB学习工具“Scory for IB”</b>、从单打独斗到与多国伙伴在达特茅斯夏校中合作完成<b>青少年财商教育APP“Meet Blue Scoops”</b>的蜕变历程。“你不必一开始就很厉害，但你可以从‘我想试试’开始”，这句话不仅是他自己成长的写照，也鼓励了所有的七德伙伴勇敢做<b>“答案的创造者”</b>，而非等待者。", "kindZ": "Commendation 表扬 | Creativity 创新", "en": "As the only student speaker at the opening ceremony of the new school year, Pierce started from his own growth: from a “complete beginner at code” to <b>building the IB study tool “Scory for IB”</b>, and from going it alone to working with partners from several countries at the Dartmouth summer school on <b>“Meet Blue Scoops”, a financial literacy app for teenagers</b>. “You don’t have to be great at the start, but you can start from ‘I want to try.’” The line sums up his own growth, and it encouraged everyone in our Seven Virtues community to be bold <b>“creators of answers”</b>, not people who wait for them.", "tier": "fg", "pull": "“You don’t have to be great at the start, but you can start from ‘I want to try.’”", "pullZ": "“你不必一开始就很厉害，但你可以从‘我想试试’开始”"}, {"k": "note", "kind": "Commendation · Creativity", "fill": "var(--paper)", "by": "Jiahui N*****", "when": "Oct 18, 2026", "hp": 0, "lang": "zh", "text": "Pierce自从创办AI学生社团后，积极投入工作、思考规划，主办了两次有趣的社团招新活动。另外，来校外参加港科大上海中心的AI讲座，认真学习，表扬👍 如果更多主动和老师同学们沟通协作，会比自己一个人的力量更大哦！", "kindZ": "Commendation 表扬 | Creativity 创新", "en": "Since founding the student AI club, Pierce has thrown himself into the work and the planning, and has run two fun recruitment events. He also went off campus to an AI talk at HKUST’s Shanghai centre and studied hard. Well done 👍 If he reaches out more to teachers and classmates to work together, he’ll find a team is stronger than one person alone!", "tier": "fg", "pull": "“Since founding the student AI club, Pierce has thrown himself into the work and the planning…”", "pullZ": "“Pierce自从创办AI学生社团后，积极投入工作、思考规划…”"}, {"k": "note", "kind": "Commendation · Creativity", "fill": "var(--paper)", "by": "Jiahui N*****", "when": "Nov 15, 2026", "hp": 0, "lang": "zh", "text": "参加上海市2026年“未来杯”高中生科技创新交流展示活动，分享自己设计的AI工具Celk。前期准备充分认真，顺利完成答辩，表扬～", "kindZ": "Commendation 表扬 | Creativity 创新", "en": "Took part in Shanghai’s 2026 “Future Cup” science and technology innovation showcase for high school students, presenting Celk, the AI tool he designed. Thorough preparation, and a smooth defence. Well done~", "tier": "fg", "pull": "“…presenting Celk, the AI tool he designed. Thorough preparation, and a smooth defence.”", "pullZ": "“…分享自己设计的AI工具Celk。前期准备充分认真，顺利完成答辩…”"}];
+/* ---------- recognition: two clotheslines across the night sky (foreground milestones + background everyday notes) ----------
+   Its own held beat after Activity. While it plays, the old timeline s waits at SH
+   and the two belts run in depth parallax on progress q. */
+const recEl=el("div","",stage,null); recEl.id="rec"; recEl.setAttribute("data-nosnippet","");
+const recFgCount=REC.filter(r=>r.tier==="fg").length;
+recEl.innerHTML=`<svg class="line back-line" aria-hidden="true"><path/></svg><svg class="line front-line" aria-hidden="true"><path/></svg><div class="head"><div class="kick">RECOGNITION · 2025–2026</div><h2><i class="slot"></i>In their words</h2><p class="sub">Along the way, some people wrote things down. Eleven commendations from teachers, and a few emails and messages I kept, copied as they were written. The bigger moments hang up front.</p></div><div class="meter" aria-hidden="true"><span class="n">01 / ${String(recFgCount).padStart(2,"0")}</span><i><b></b></i><span class="all">milestones · ${REC.length} notes in all</span></div><div class="focus-scrim" aria-hidden="true"><span>Click note to hang it back</span></div>`;
+const recLineBack=recEl.querySelector("svg.back-line path"), recLineFront=recEl.querySelector("svg.front-line path"), recMeterB=recEl.querySelector(".meter b"), recMeterN=recEl.querySelector(".meter .n"), recScrim=recEl.querySelector(".focus-scrim");
+const esc=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;");
+const wrapZh=s=>esc(s).replace(/([\u3400-\u9fff]+)/g,'<span class="zh-n" lang="zh-Hans">$1</span>');
+let focusNote=null, focusQ=0;
+function setFocus(o){
+  if(focusNote===o)return;
+  const prev=focusNote;
+  focusNote=o; focusQ=recQ;
+  if(prev&&!reduce)prev.om+=(prev.j>.5?1:-1)*1.15;
+  recEl.classList.toggle("has-focus",!!o);
+  recKey=""; pushActive=true;
+}
+recScrim.addEventListener("click",()=>setFocus(null));
+const recNotes=REC.map((r,i)=>{
+  const isFg=r.tier==="fg";
+  const n=el("div","note paper "+(isFg?"fg-note":"bg-note")+(r.hp?" hp":"")+(r.fill==="var(--verm)"?" verm":"")+(r.pull?" has-pull":""),recEl,null);
+  let body="";
+  const pullHtml=r.pull?(r.pullZ?`<div class="pull e">${esc(r.pull)}</div><div class="pull z" lang="zh-Hans">${esc(r.pullZ)}</div>`:`<div class="pull">${esc(r.pull)}</div>`):"";
+  if(r.k==="mail")body=`${pullHtml}<div class="mail">${r.ps.map((p,j)=>`<p data-j="${j}">${esc(p)}</p>`).join("")}</div>`;
+  else if(r.k==="chat")body=`${pullHtml}${r.bubs.map(b=>b.sep?`<div class="bsep">${esc(b.sep)}</div>`:b.emo?`<div class="bemo" aria-label="${esc(b.label||"")}">${esc(b.emo)}</div>`:`<div class="bub${r.grey?" grey":""}">${esc(b)}</div>`).join("")}`;
+  else if(r.k==="scrap")body=r.en?`<div class="big e">${esc(r.en)}</div><div class="big z" lang="zh-Hans">${esc(r.text)}</div>`:`<div class="big">${esc(r.text)}</div>`;
+  else body=pullHtml+(r.en?`<div class="tx e">${r.en}</div><div class="tx z" lang="zh-Hans">${r.text}</div>`:`<div class="tx">${r.text}</div>`);
+  const kind=r.kindZ&&r.en?`<div class="kind e">${esc(r.kind)}</div><div class="kind z" lang="zh-Hans">${esc(r.kindZ)}</div>`:`<div class="kind">${esc(r.kind)}</div>`;
+  const tog=r.en?`<button class="orig" type="button" aria-pressed="false" aria-label="${esc("Show the original Chinese of the note from "+(r.by||"Qibao Dwight")+(r.when?", "+r.when:""))}">\u539f\u6587</button>`:"";
+  if(r.en)n.classList.add("tr");
+  n.innerHTML=`<div class="nsh"></div><i class="pin"></i><div class="lift"><div class="bg"></div><div class="in">${kind}${body}${r.hp?'<span class="stamp">House Points <span class="zh-n" lang="zh-Hans">\u5956\u52b1</span>HP</span>':""}${r.by||r.when||tog?`<div class="by"><span>${wrapZh(r.by)}</span><span>${esc(r.when)}${tog}</span></div>`:""}</div></div>`;
+  n.querySelectorAll(".in>*:not(.by),.by>span:first-child").forEach(e=>e.setAttribute("aria-hidden","true"));
+  const o={el:n,r,tier:isFg?"fg":"bg",x:0,w:0,h:0,yo:0,r0:0,j:0,th:0,om:0,fp:0,last:"",vis:-1,zh:false,seed:90+i*11};
+  if(isFg){
+    if(r.en){const flip=e=>{if(e)e.stopPropagation(); setLang(o,!o.zh)}; n.addEventListener("click",()=>flip()); n.querySelector(".orig").addEventListener("click",flip)}
+  } else {
+    n.addEventListener("click",()=>{if(focusNote===o)setFocus(null);else setFocus(o)});
+    /* keyboard: Enter or Space brings a back-row note forward; on a translated note, pressing again shows the original */
+    n.tabIndex=0; n.setAttribute("role","button"); n.setAttribute("aria-label","Bring forward the note from "+(r.by||"Qibao Dwight")+(r.when?", "+r.when:""));
+    n.addEventListener("keydown",e=>{if(e.key!=="Enter"&&e.key!==" ")return; e.preventDefault(); if(focusNote!==o)setFocus(o); else if(r.en)setLang(o,!o.zh); else setFocus(null)});
+    if(r.en){n.querySelector(".orig").tabIndex=-1;n.querySelector(".orig").addEventListener("click",e=>{e.stopPropagation(); if(focusNote!==o)setFocus(o); else setLang(o,!o.zh)})}
+  }
+  return o;
+});
+const recFg=recNotes.filter(n=>n.tier==="fg"), recBg=recNotes.filter(n=>n.tier==="bg");
+let RV=480, recWF=0, recWB=0, recYBack=0, recYFront=0, bgScale=.64, recXF=0, recXB=0, recXFp=null, recXBp=null, recMix=0, recQ=-1, recVis=-1, RCX=0, RCY=0, RCD=10, recKey="";
+function layoutRec(narrow){
+  const rx=narrow?W*.06:W*.065, ry=narrow?H*.085:H*.12, Fr=clamp(W*(narrow?.095:.05),34,82);
+  recEl.style.setProperty("--rx",rx+"px"); recEl.style.setProperty("--ry",ry+"px"); recEl.style.setProperty("--Fr",Fr+"px");
+  const head=recEl.querySelector(".head"), hb=ry+head.offsetHeight;
+  { const sl=head.querySelector(".slot").getBoundingClientRect(); RCD=Fr*.3; RCX=sl.left-Fr*.29; RCY=sl.top-Fr*.245; }
+  recYBack=hb+clamp(H*.022,12,26);
+  recYFront=recYBack+clamp(H*.135,68,128);
+  bgScale=narrow?.68:.64;
+  const bot=H-(narrow?56:clamp(H*.08,52,80)), availF=bot-recYFront-8, availB=H*.76;
+  const fgBaseW=narrow?Math.min(W*.82,360):clamp(W*.25,320,395), fgPad=narrow?24:clamp(fgBaseW*.088,27,34);
+  const bgBaseW=narrow?Math.min(W*.78,320):clamp(W*.22,285,330), bgPad=narrow?22:clamp(bgBaseW*.088,25,31);
+  const R=rng(23);
+  let xf=0;
+  recFg.forEach(n=>{
+    const k=n.r.k; let w=Math.round(k==="mail"?(narrow?fgBaseW:Math.min(fgBaseW*1.58,610)):k==="chat"?(narrow?fgBaseW:fgBaseW*1.04):k==="scrap"?(narrow?fgBaseW*.94:fgBaseW*.92):fgBaseW);
+    n.el.style.width=w+"px"; n.el.style.setProperty("--np",fgPad+"px");
+    const inn=n.el.querySelector(".in"); let nf=narrow?14:15, pf=narrow?19.5:clamp(W*.0165,20,25);
+    inn.querySelectorAll(".mail p").forEach(p=>p.style.display="");
+    const fit=()=>{n.el.style.setProperty("--nf",nf+"px");n.el.style.setProperty("--pf",pf+"px");return inn.offsetHeight};
+    const both=()=>{if(!n.r.en)return fit(); const z=n.zh; n.el.classList.remove("zh"); const a=fit(); n.el.classList.add("zh"); const b=fit(); n.el.classList.toggle("zh",z); return Math.max(a,b)};
+    let h=both();
+    while(h>availF&&nf>11.5){nf-=.5;pf=Math.max(16,pf-.85);h=both()}
+    /* a long note that still doesn't fit (a short window): let it grow wider instead of running off the bottom */
+    const wMax=Math.round(narrow?W*.9:Math.min(W*.5,w*1.8));
+    while(h>availF&&w<wMax){w=Math.min(wMax,w+20); n.el.style.width=w+"px"; h=both()}
+    h=fit();
+    if(h>availF){const ps=[...inn.querySelectorAll(".mail p")]; for(let j=ps.length-1;j>1&&h>availF;j--){ps[j].style.display="none";h=fit()}}
+    n.w=w; n.h=Math.ceil(h); n.el.style.height=n.h+"px";
+    n.el.querySelector(".bg").innerHTML=paperSVG(w,n.h,n.seed,n.r.fill,{amp:Math.max(5,w*.018),fiber:true});
+    n.j=R(); n.r0=(R()-.5)*2.8; n.yo=(R()-.5)*Math.min(16,H*.018);
+    n.x=xf; xf+=w+(narrow?32:clamp(W*.044,48,84))+R()*22; n.last=""; n.vis=-1;
+  });
+  let xb=0;
+  recBg.forEach(n=>{
+    const w=Math.round(bgBaseW);
+    n.el.style.width=w+"px"; n.el.style.setProperty("--np",bgPad+"px");
+    const inn=n.el.querySelector(".in"); let nf=narrow?14:15, pf=narrow?19:21;
+    const fit=()=>{n.el.style.setProperty("--nf",nf+"px");n.el.style.setProperty("--pf",pf+"px");return inn.offsetHeight};
+    const both=()=>{if(!n.r.en)return fit(); const z=n.zh; n.el.classList.remove("zh"); const a=fit(); n.el.classList.add("zh"); const b=fit(); n.el.classList.toggle("zh",z); return Math.max(a,b)};
+    let h=both();
+    while(h>availB&&nf>12){nf-=.5;h=both()}
+    h=fit();
+    n.w=w; n.h=Math.ceil(h); n.el.style.height=n.h+"px";
+    n.el.querySelector(".bg").innerHTML=paperSVG(w,n.h,n.seed,n.r.fill,{amp:Math.max(5,w*.02),fiber:true,shade:true});
+    n.j=R(); n.r0=(R()-.5)*3.6; n.yo=(R()-.5)*Math.min(14,H*.015);
+    const visW=w*bgScale;
+    n.x=xb; xb+=visW+(narrow?22:clamp(W*.024,26,46))+R()*18; n.last=""; n.vis=-1;
+  });
+  recWF=xf; recWB=xb; recKey="";
+  const travel=W*1.04+recWF+50; RV=Math.round(travel*.47/H*100+36);
+}
+/* each line sags between pins and rises with a slow wave */
+const recClipY=(n)=>n.tier==="fg"?(recYFront+n.yo+Math.sin(n.x/(W*.52)+1.5)*Math.min(14,H*.016)):(recYBack+n.yo+Math.sin(n.x/(W*.62)+.4)*Math.min(11,H*.013));
+function drawRope(pathEl,pts,sagK,y0){
+  const L=pts.length?[[Math.min(-80,pts[0][0]-W),pts[0][1]-4],...pts,[Math.max(W+80,pts[pts.length-1][0]+W),pts[pts.length-1][1]-4]]:[[-80,y0-4],[W+80,y0-4]];
+  let d=`M${L[0][0].toFixed(1)} ${L[0][1].toFixed(1)}`;
+  for(let i=1;i<L.length;i++){const A=L[i-1],B=L[i],sag=Math.min(28,Math.abs(B[0]-A[0])*sagK); d+=`Q${((A[0]+B[0])/2).toFixed(1)} ${((A[1]+B[1])/2+sag*2).toFixed(1)} ${B[0].toFixed(1)} ${B[1].toFixed(1)}`}
+  pathEl.setAttribute("d",d);
+}
+function renderRec(){
+  const q=recQ, inB=q>0&&q<1, a=inB?sstep(0,.035,q)*(1-sstep(.965,1,q))*(1-dMix):0;
+  recMix=inB?sstep(0,.05,q)*(1-sstep(.955,1,q)):0;
+  const vis=inB&&dMix<.995?1:0; if(vis!==recVis){recEl.style.visibility=vis?"visible":"hidden";recVis=vis;if(!vis&&focusNote)setFocus(null)}
+  if(!vis)return;
+  const qc=clamp(q,0,1);
+  recXF=lerp(W*1.04,-recWF-50,qc);
+  recXB=lerp(W*.84,-recWB+W*.14,qc);
+  let maxFp=0; for(const n of recBg)if(n.fp>maxFp)maxFp=n.fp;
+  const pm=1-ease(maxFp);
+  const pxF=-mx*14*pm, pyF=-my*7*pm, pxB=-mx*5*pm, pyB=-my*2.5*pm;
+  const key=a.toFixed(3)+"|"+recXF.toFixed(1)+"|"+pxF.toFixed(1)+"|"+pyF.toFixed(1)+"|"+recNotes.map(n=>n.th.toFixed(2)+(n.fp?":"+n.fp.toFixed(3):"")).join(",");
+  if(key===recKey)return; recKey=key;
+  recEl.style.opacity=a.toFixed(3);
+  const ptsF=[], ptsB=[]; let near=0, best=1e9;
+  recFg.forEach((n,i)=>{
+    const cx=recXF+n.x+n.w/2+pxF, cy=recClipY(n)+pyF, on=cx+n.w/2>-80&&cx-n.w/2<W+80;
+    if(cx+n.w>-W*.4&&cx-n.w<W*1.4)ptsF.push([cx,cy]);
+    const d=Math.abs(cx-W*.5); if(d<best){best=d;near=i}
+    if(!on){if(n.vis!==0){n.el.style.visibility="hidden";n.vis=0}return}
+    if(n.vis!==1){n.el.style.visibility="inherit";n.vis=1}
+    const tf=`translate3d(${(cx-n.w/2).toFixed(1)}px,${(cy-7).toFixed(1)}px,0) rotate(${(n.r0+n.th).toFixed(2)}deg)`;
+    if(tf!==n.last){n.el.style.transform=tf;n.last=tf}
+  });
+  const narrow=W/H<.85;
+  recBg.forEach(n=>{
+    const visW=n.w*bgScale, cx=recXB+n.x+visW/2+pxB, cy=recClipY(n)+pyB;
+    const lifting=n.fp>.005;
+    if(cx+visW>-W*.4&&cx-visW<W*1.4)ptsB.push([cx,cy]);
+    const on=lifting||(cx+visW/2>-80&&cx-visW/2<W+80);
+    if(!on){if(n.vis!==0){n.el.style.visibility="hidden";n.vis=0}return}
+    if(n.vis!==1){n.el.style.visibility="inherit";n.vis=1}
+    n.el.classList.toggle("lifting",lifting);
+    const ropeTx=cx-n.w/2, ropeTy=cy-7, ropeRot=n.r0+n.th;
+    const fSc=narrow?Math.min((W*.88)/n.w,1.06):Math.min(1.14,(H*.78)/n.h);
+    const e=ease(n.fp);
+    const tx=lerp(ropeTx,W/2-n.w/2,e), ty=lerp(ropeTy,H/2-7-(n.h/2-7)*fSc,e);
+    const rot=lerp(ropeRot,0,e), sc=lerp(bgScale,fSc,e);
+    const tf=`translate3d(${tx.toFixed(1)}px,${ty.toFixed(1)}px,0) rotate(${rot.toFixed(2)}deg) scale(${sc.toFixed(3)})`;
+    if(tf!==n.last){n.el.style.transform=tf;n.last=tf}
+    const sh=n.el.querySelector(".shade"), pin=n.el.querySelector(".pin");
+    if(lifting){if(sh)sh.style.opacity=(.34*(1-e)).toFixed(3); if(pin)pin.style.opacity=(1-e).toFixed(3)}
+    else{if(sh&&sh.style.opacity)sh.style.opacity=""; if(pin&&pin.style.opacity)pin.style.opacity=""}
+  });
+  drawRope(recLineBack,ptsB,.055,recYBack+pyB);
+  drawRope(recLineFront,ptsF,.07,recYFront+pyF);
+  recMeterB.style.transform=`scaleX(${qc.toFixed(3)})`;
+  const nt=String(near+1).padStart(2,"0")+" / "+String(recFg.length).padStart(2,"0"); if(recMeterN.textContent!==nt)recMeterN.textContent=nt;
+}
+/* weight: each note is a damped pendulum hanging from its pin. Foreground and background
+   belts move at different speeds, so they swing with matching physical inertia. */
+let recPx=-9999,recPy=-9999;
+addEventListener("pointermove",e=>{if(e.pointerType!=="mouse"||recVis!==1||focusNote){recPx=e.clientX;recPy=e.clientY;return}
+  const dx=recPx<-9000?0:e.clientX-recPx; recPx=e.clientX; recPy=e.clientY;
+  const pxF=-mx*14, pyF=-my*7, pxB=-mx*5, pyB=-my*2.5;
+  for(const n of recFg){ if(n.vis!==1)continue; const cx=recXF+n.x+n.w/2+pxF, cy=recClipY(n)+pyF;
+    if(e.clientX>cx-n.w/2&&e.clientX<cx+n.w/2&&e.clientY>cy&&e.clientY<cy+n.h){ const lever=clamp((e.clientY-cy)/n.h,.15,1); n.om+=clamp(-dx*.045*lever,-1.4,1.4); return } }
+  for(const n of recBg){ if(n.vis!==1||n.fp>.01)continue; const visW=n.w*bgScale, visH=n.h*bgScale, cx=recXB+n.x+visW/2+pxB, cy=recClipY(n)+pyB;
+    if(e.clientX>cx-visW/2&&e.clientX<cx+visW/2&&e.clientY>cy&&e.clientY<cy+visH){ const lever=clamp((e.clientY-cy)/visH,.15,1); n.om+=clamp(-dx*.032*lever,-1.1,1.1); } }
+},{passive:true});
+function stepRec(dt){
+  if(recVis!==1){recXFp=recXBp=null;return false}
+  if(focusNote&&(Math.abs(recQ-focusQ)>.045||recQ<=0||recQ>=1))setFocus(null);
+  let moving=false;
+  for(const n of recBg){
+    const tgt=focusNote===n?1:0;
+    if(n.fp!==tgt){
+      if(reduce)n.fp=tgt;
+      else{const step=.085*dt; n.fp=tgt>n.fp?Math.min(1,n.fp+step):Math.max(0,n.fp-step)}
+      moving=true;
+    }
+  }
+  if(reduce){recXFp=recXBp=null;return moving}
+  const qc=clamp(recQ,0,1), XF=lerp(W*1.04,-recWF-50,qc), XB=lerp(W*.84,-recWB+W*.14,qc);
+  const vF=recXFp==null?0:(XF-recXFp)/dt, vB=recXBp==null?0:(XB-recXBp)/dt;
+  recXFp=XF; recXBp=XB;
+  const wantF=clamp(vF*.075,-10,10), wantB=clamp(vB*.06,-7,7);
+  for(const n of recFg){
+    const K=.016*(.75+.5*n.j), C=.085;
+    n.om+=(-K*(n.th-wantF)-C*n.om)*dt; n.th+=n.om*dt;
+    if(Math.abs(n.om)>.004||Math.abs(n.th-wantF)>.02)moving=true;
+  }
+  for(const n of recBg){
+    const K=.014*(.75+.5*n.j), C=.09;
+    n.om+=(-K*(n.th-wantB)-C*n.om)*dt; n.th+=n.om*dt;
+    if(Math.abs(n.om)>.004||Math.abs(n.th-wantB)>.02)moving=true;
+  }
+  return moving;
+}
+/* flip a note between the English translation and the original Chinese; the note gets knocked and swings */
+function setLang(n,zh){
+  n.zh=zh; n.el.classList.toggle("zh",zh); const b=n.el.querySelector(".orig");
+  if(b){b.textContent=zh?"EN":"\u539f\u6587"; b.setAttribute("aria-pressed",zh?"true":"false"); b.setAttribute("aria-label",zh?"Show the English translation":"Show the original Chinese")}
+  const h=Math.ceil(n.el.querySelector(".in").offsetHeight); n.h=h; n.el.style.height=h+"px";
+  n.el.querySelector(".bg").innerHTML=paperSVG(n.w,h,n.seed,n.r.fill,{amp:Math.max(5,n.w*(n.tier==="fg"?.018:.02)),fiber:true,shade:n.tier==="bg"});
+  if(n.fp>.005){const sh=n.el.querySelector(".shade"); if(sh)sh.style.opacity=(.34*(1-ease(n.fp))).toFixed(3)}
+  const t=n.el.querySelector(".in"); t.classList.remove("swap"); void t.offsetWidth; t.classList.add("swap");
+  if(!reduce&&n.fp<.05)n.om+=(n.j>.5?1:-1)*1.5; recKey=""; pushActive=true;
+}
+
+/* ---------- layout: everything that depends on the viewport ---------- */
+let W=0,H=0,K=1,ROW=[],CDIM=[],PT=[],PJ0=[],PJW=[],BROW=[],FAR=1,CLX=0,CLY=0,CLD=10,BRX=0,BRY=0,BRD=10,B2Y=0,B2A=0,B2U=0,BRG=null;
+const LAST=ORDER.indexOf("i");
+/* On a phone the stage is as tall as the screen with the browser bars tucked away (100lvh), so nothing
+   jumps when they slide. But while the bars show, the bottom of it sits under them. So the scene is laid
+   out inside the always-visible part (100svh), and the strip below is just more sky. */
+/* the Chinese font (only used when a note shows its original) loads after the page is drawn, never in its way;
+   once it arrives the notes are measured again so the Chinese text fits its paper */
+window.__zhCSS=()=>{if(!document.fonts||!document.fonts.load)return; document.fonts.load('300 16px "Noto Serif SC"','\u6587').then(()=>{if(booted){layout();readScroll()}}).catch(()=>{})};
+if((document.getElementById("zhcss")||{}).media==="all")setTimeout(window.__zhCSS,0);
+const vhProbe=document.createElement("div"); vhProbe.style.cssText="position:fixed;left:0;top:0;width:0;height:100vh;height:100svh;visibility:hidden;pointer-events:none"; document.body.appendChild(vhProbe);
+let stageH=0;
+/* A short computer window (under 700px tall, e.g. half a laptop screen) can't fit the scenes at a readable type size.
+   There the page is laid out as if the window were 700px tall and the whole stage is scaled down to fit, like zooming out. */
+const SHORT=700, fineP=matchMedia("(pointer:fine)").matches; let ZS=1;
+function layout(){
+  const RW=document.documentElement.clientWidth||innerWidth, RH=vhProbe.offsetHeight||innerHeight;
+  if(!RW||!RH)return;
+  ZS=(fineP&&RH<SHORT&&RW/RH>1.25)?Math.max(.7,RH/SHORT):1;
+  stage.style.transform="none";
+  if(ZS<1){stage.style.right="auto";stage.style.width=(RW/ZS)+"px";stage.style.height=(RH/ZS)+"px";stage.style.transformOrigin="0 0"}
+  else{stage.style.right="";stage.style.width="";stage.style.height=""}
+  W=stage.clientWidth||RW; stageH=stage.clientHeight||RH;
+  if(!W||!stageH)return;
+  H=ZS<1?stageH:Math.min(stageH,vhProbe.offsetHeight||stageH);
+  stage.style.setProperty("--sb",(stageH-H)+"px");
+  const narrow=W/H<.85, U=Math.min(W*(narrow?.95:.62),H), EM=narrow?Math.min(W*.98,H*.6):U*1.12, k=EM/1000;
+  K=k; FAR=Math.hypot(W,H);
+  {const na=document.querySelector("#nav a"), nb=na?Math.ceil(na.getBoundingClientRect().bottom):56; lettersEl.style.setProperty("--lt0",(nb+16)+"px"); lettersEl.style.setProperty("--lt1",(nb+106)+"px")}
+  layoutRec(narrow); recomputeMap();
+
+  /* clouds */
+  const cw0=Math.max(W,H*.9); const cs=[[cw0*.46,-cw0*.08,H*.2,.05,3],[cw0*.4,W-cw0*.3,H*.02,.09,8],[cw0*.56,W*.5-cw0*.2,H*.56,.14,5]];
+  clouds.forEach((t,i)=>{const [cw,x,y,dep,seed]=cs[i],ch=cw*.62; drawCloud(t.el,Math.round(cw),Math.round(ch),seed);
+    CDIM[i]=[cw,ch]; const X=W*dep*2.2,Y=H*dep*.5; t.X=X; t.Y=Y; const at=(pp,o)=>{const ss=sOf(pp);return [ss,{x:x-X*ss,y:y-Y*ss,o:o}]}; t.byS=1; t.frames=[at(0,1),at(.775,1),at(.865,.3),[S2,{x:x-X*S2,y:y-Y*S2,o:.28}],at(.955,.22),[1,{x:x-X,y:y-Y,o:.22}]]; t.lin=true;});
+
+  /* dot row */
+  const gap=120*k, rowW=gap*6;
+  const rx=(narrow?W*.5:W*.56)-rowW/2, ry=narrow?H*.47:H*.44;
+  const row=ORDER.map((ch,i)=>[rx+gap*(i>2?i+1:i),ry]); ROW=row;
+
+  /* big papers: [w,h, cx,cy, rot, fill, opts, out dx,dy,dr, end cx,cy,rot] */
+  const P={
+    verm:[W*.58,H*.62, W*.83,H*.93,-7,"var(--verm)",{}, W*.75,-H*.35,24, W*.86,H*1.19,5],
+    ink: [W*.44,H*.2,  W*.74,H*.70,5,"var(--ink)",{amp:Math.max(7,H*.014)}, W*.9,H*.1,-14, W*.5,H*1.02,-2],
+    grid:[W*.74,H*.6,  W*.24,H*.98,-6,"var(--paper)",{grid:Math.max(14,U*.026)}, -W*.95,H*.3,-20, W*.2,H*1.2,4],
+    trace:[W*.4,H*.4,  W*.5,H*.99,7,"rgba(255,255,255,.62)",{rim:"rgba(255,255,255,.9)"}, -W*.1,H*.9,16, W*.63,H*1.13,-6],
+  };
+  if(narrow){P.verm[2]=W*.9;P.verm[3]=H*.96;P.ink[2]=W*.72;P.ink[3]=H*.74;P.ink[0]=W*.7;P.grid[0]=W*1.05;P.grid[2]=W*.3;P.grid[3]=H*.99;P.trace[0]=W*.66;P.trace[2]=W*.55;P.trace[3]=H*1.0;}
+  const stag={ink:0,verm:.02,trace:.045,grid:.07};
+  for(const key in papers){
+    const t=papers[key],[w,h,cx,cy,rot,fill,opts,dx,dy,dr,ex,ey,er]=P[key];
+    t.el.style.width=w+"px";t.el.style.height=h+"px";
+    t.el.innerHTML=`<div class="sh"></div><div class="lift">`+paperSVG(Math.round(w),Math.round(h),key.length*13+key.charCodeAt(0),fill,{...opts,fiber:true})+(key==="trace"?`<div class="inner"><div class="spec">Scory Serif Regular 400<b>Pengye He</b></div></div>`:"")+`</div>`; shadowed(t);
+    t.ox=w/2;t.oy=h/2; const a=.09+stag[key];
+    t.frames=[[0,{x:cx,y:cy,r:rot,o:1,h:0}],[a,{x:cx,y:cy,r:rot,o:1,h:0}],[a+.2,{x:cx+dx,y:cy+dy,r:rot+dr,o:1,h:1}],[.885+stag[key]*.5,{x:ex+(dx<0?-W*.7:W*.7),y:ey+H*.3,r:er+dr*.6,o:1,h:1}],[.96+stag[key]*.4,{x:ex,y:ey,r:er,o:1,h:0},softBack]];
+  }
+
+  /* cards */
+  const cols=narrow?2:3, rowsN=narrow?3:2, cw=narrow?W*.445:Math.min(W*.275,430), g=U*.022;
+  /* phones: the caption sits on the shared header line and the cards share out the height that is left */
+  const capY=H*.085, capH=capEl.offsetHeight||20;
+  let ch=narrow?Math.min(W*.6,(H*.935-(capY+capH+g*2.2)-(rowsN-1)*g-g*.8)/rowsN):Math.min(H*.3,300);
+  const gx=W/2-(cols*cw+(cols-1)*g)/2, gy=narrow?Math.max(capY+capH+g*2.2,H*.5-(rowsN*ch+(rowsN-1)*g)/2):H*.535-(rowsN*ch+(rowsN-1)*g)/2;
+  const fills=["var(--paper)","var(--verm)","var(--paper)","var(--lilac)","var(--paper)","var(--paper)"], grids=[1,0,0,0,0,1];
+  const rots=[-2.4,1.6,-1,2.1,-1.7,1.2].map(v=>narrow?v*.6:v);
+  const Tsize=clamp(W*(narrow?.058:.026),20,40), pad=clamp(cw*.085,14,30), dotD=Tsize*.36, ind=dotD+Tsize*.3;
+  const bullet=[];
+  cards.forEach((t,i)=>{
+    const c=i%cols, r=Math.floor(i/cols), cx=gx+c*(cw+g)+cw/2+(r%2?g*.9:-g*.5), cy=gy+r*(ch+g)+ch/2+(c%2?g*.8:0), rot=rots[i];
+    t.el.style.width=cw+"px";t.el.style.height=ch+"px";t.el.style.setProperty("--pad",pad+"px");t.el.style.setProperty("--T",Tsize+"px");t.el.style.setProperty("--ind",ind+"px");
+    t.el.querySelector(".bg").innerHTML=paperSVG(Math.round(cw),Math.round(ch),40+i*9,fills[i],{amp:Math.max(5,cw*.022),grid:grids[i]?Math.max(12,U*.022):0,fiber:true});
+    t.ox=cw/2;t.oy=ch/2;
+    const a=.37+i*.018, b=.70+(5-i)*.01, side=(i%2?1:-1), rest={x:cx,y:cy,r:rot,s:1,o:1,h:0};
+    /* waiting spot below the screen: far enough that even tilted 40 degrees no corner peeks in during About */
+    const hid=Math.hypot(cw,ch)/2+14;
+    t.frames=[[0,{x:cx-side*W*.2+W*1.1*(narrow?side:1),y:Math.max(cy+H*.9,H+hid+H*.1),r:rot+side*38,s:1,o:1,h:1}],[a,{x:cx+W*(narrow?side*.9:.75),y:Math.max(cy+H*.75,H+hid),r:rot+side*34,s:1,o:1,h:1}],[a+.15,rest,back],
+      [a+.176,rest],[a+.195,{x:cx,y:cy+3,r:rot+side*.9,s:.972,o:1,h:0},easeOut],[a+.235,rest,back],
+      [b,rest],[b+.11,{x:cx-W*(.55+c*.12)*(narrow?side:1),y:cy-H*(.75+r*.2),r:rot-side*40,s:1,o:1,h:1}]];
+    /* where this card's bullet sits (title baseline area), rotated with the card */
+    t.el.style.transform="none"; const h2=t.el.querySelector("h2"); const lx=pad+dotD/2-cw/2, ly=h2.offsetTop+Tsize*.56-ch/2, q=rot*Math.PI/180;
+    bullet.push([cx+lx*Math.cos(q)-ly*Math.sin(q), cy+lx*Math.sin(q)+ly*Math.cos(q), a+.15]);
+  });
+
+  {const cyy=narrow?capY+capH:gy-g*2.4; /* y is the caption's bottom edge (oy = its height) */ cap.frames=[[0,{x:gx,y:cyy,o:0}],[.5,{x:gx,y:cyy+8,o:0}],[.56,{x:gx,y:cyy,o:1},easeOut],[.69,{x:gx,y:cyy,o:1}],[.71,{x:gx,y:cyy-8,o:0}]];} cap.oy=capEl.offsetHeight;
+  /* wordmark */
+  const F=clamp(W*(narrow?.21:.17),60,270); markEl.style.setProperty("--F",F+"px"); markEl.style.transform="none";
+  conEl.style.transform="none"; colEl.style.transform="none";
+  const mw=markEl.offsetWidth, mh=markEl.offsetHeight, conH=conEl.offsetHeight, colH=colEl.offsetHeight;
+  const gap2=Math.max(12,H*.022), blockH=mh*1.1+conH+gap2+colH;
+  const mx=W/2, my=Math.max(H*.14+mh/2,H*.495-blockH/2+mh/2); mark.ox=mw/2;mark.oy=mh/2;
+  mark.frames=[[0,{x:mx,y:my,o:0}],[.885,{x:mx,y:my+F*.05,o:0}],[.955,{x:mx,y:my,o:1},easeOut]];
+  const gp=markEl.querySelector(".gap"); const dotX=mx-mw/2+gp.offsetLeft+F*.118, dotY=my-mh/2+gp.offsetTop-F*.04;
+  con.ox=conEl.offsetWidth/2; con.oy=0; const cy1=my+mh*.6, cy2=cy1+conH+gap2;
+  con.frames=[[0,{x:mx,y:cy1,o:0}],[.93,{x:mx,y:cy1+10,o:0}],[.975,{x:mx,y:cy1,o:1},easeOut]];
+  colo.ox=colEl.offsetWidth/2; colo.oy=0;
+  colo.frames=[[0,{x:mx,y:cy2,o:0}],[.95,{x:mx,y:cy2+10,o:0}],[.99,{x:mx,y:cy2,o:1},easeOut]];
+  const ax=narrow?W*.06:W*.065, ay=narrow?H*.585:H*.6;
+  about.frames=[[0,{x:ax,y:ay,o:0}],[.2,{x:ax,y:ay+12,o:0}],[.26,{x:ax,y:ay,o:1},easeOut],[.375,{x:ax,y:ay,o:1}],[.405,{x:ax,y:ay-10,o:0}]];
+  aboutEl.style.transform="none"; const by1=ay+aboutEl.offsetHeight+Math.max(14,H*.028);
+  b1.frames=[[0,{x:ax,y:by1,o:0}],[.305,{x:ax,y:by1+12,o:0}],[.345,{x:ax,y:by1,o:1},easeOut],[.378,{x:ax,y:by1,o:1}],[.408,{x:ax,y:by1-10,o:0}]];
+  { const Fb=clamp(W*(narrow?.074:.036),25,54); b2El.style.setProperty("--Fb",Fb+"px"); b2El.style.transform="none";
+    const b2y=H*.5-b2El.offsetHeight/2-H*.04, r0=b2El.getBoundingClientRect(), r1=b2El.querySelector(".slot").getBoundingClientRect();
+    BRD=Fb*.3; BRX=ax+(r1.left-r0.left)-Fb*.37; BRY=b2y+(r1.top-r0.top)-Fb*.245;
+    /* the sentence (with its dot) starts low, rises while the crowd gathers under it, and keeps rising into the QDSAC title */
+    B2Y=b2y; B2A=narrow?H*.05:H*.1; B2U=narrow?H*.06:H*.1; b2.ax=ax;
+    /* the other five dots wait loose in the empty sky beside the sentence, not in a row after it */
+    if(!narrow) BROW=[[.6,.33],[.75,.25],[.88,.37],[.68,.5],[.83,.55]].map(([u,v])=>[W*u,H*v]);
+    else { const y0=b2y+B2A+b2El.offsetHeight+H*.05, y1=Math.max(y0+H*.08,H*.62); BROW=[[.18,0],[.46,.35],[.78,.05],[.32,1],[.64,.8]].map(([u,v])=>[W*u,lerp(y0,y1,v)]); }
+    scrim.frames=[[0,{x:0,y:0,o:0}],[S1-.03,{x:0,y:0,o:0}],[S1+.02,{x:0,y:0,o:1}],[S2,{x:0,y:0,o:1}],[S2+.06,{x:0,y:0,o:0}]]; }
+
+  /* QDSAC page: sits in the held stop; the last dot parks in front of its title */
+  { const Fc=clamp(W*(narrow?.1:.052),36,84); /* same size as the other section titles */ clubEl.style.setProperty("--Fc",Fc+"px"); clubEl.style.transform="none";
+    const qx=narrow?W*.06:W*.065, qy=narrow?H*.085:H*.12, sl=clubEl.querySelector(".slot"), r0=clubEl.getBoundingClientRect(), r1=sl.getBoundingClientRect();
+    CLD=Fc*.3; CLX=qx+(r1.left-r0.left)-Fc*.29; CLY=qy+(r1.top-r0.top)-Fc*.245; club.ox=0; club.oy=0;
+    club.frames=[[0,{x:qx,y:qy+22,o:0}],[SB+.008,{x:qx,y:qy+22,o:0}],[SB+.052,{x:qx,y:qy,o:1},easeOut],[S2-.03,{x:qx,y:qy,o:1}],[S2+.008,{x:qx,y:qy-16,o:0}]];
+    { /* one unbroken rise from low under the sky dots to the QDSAC title, paced by actual scroll distance (not by s, whose pace changes at SB) */
+      const bx=b2.ax, yA=B2Y+B2A+18, yQ=CLY-(BRY-B2Y), t0=S1-.004, t1=SB+.035, v0=vOfS(t0), v1=vOfS(t1), lin=t=>t;
+      BRG=s=>{const u=clamp((vOfS(s)-v0)/(v1-v0),0,1), e=.5-.5*Math.cos(Math.PI*u); return {e, y:lerp(yA,yQ,e), dy:lerp(yA,yQ,e)-B2Y, o:sstep(S1-.004,S1+.03,s)*(1-sstep(SB-.026,SB+.006,s))}};
+      const fr=[[0,{x:bx,y:yA,o:0}]]; for(let m=0;m<=28;m++){const ss=sOfV(lerp(v0,v1,m/28)), g=BRG(ss); fr.push([ss,{x:bx,y:g.y,o:g.o},lin])}
+      b2.frames=fr; }
+    layoutQd(narrow,qy+clubEl.offsetHeight); }
+  { /* Activity: stars across the night sky, joined in time order */
+    const ax=narrow?W*.06:W*.065, n=ACT.length, span=SA-S2;
+    actEl.style.setProperty("--ax",ax+"px"); actEl.style.setProperty("--Fa",clamp(W*(narrow?.1:.052),36,84)+"px");
+    actEl.style.setProperty("--hy",(narrow?H*.085:H*.12)+"px");
+    const head=actEl.querySelector(".head"); const hb=(narrow?H*.085:H*.12)+head.offsetHeight;
+    if(narrow){
+      const y0=hb+H*.035; actEl.style.setProperty("--cy",y0+"px"); actEl.style.setProperty("--lw",(W*.7)+"px");
+      /* measure the tallest caption (with its hint) so the chain never runs under it */
+      const capM=actEl.querySelector(".cap"), cb=capM.querySelector("b"), cpp=capM.querySelector("p"), keep=[cb.innerHTML,cpp.innerHTML]; let capH=0;
+      ACT.forEach(a=>{cb.textContent=a[0]+" \u00b7 "+a[1]; cpp.textContent=a[2]; capH=Math.max(capH,capM.offsetHeight)}); cb.innerHTML=keep[0]; cpp.innerHTML=keep[1];
+      const top=y0+capH+Math.max(22,H*.03), step=(H*.955-top)/(n-1); actEl.classList.toggle("tight",step<50);
+      ACTP=ACT.map((a,i)=>[W*(.1+(i%2?.035:0)+(i%3===2?.02:0)),top+step*i]);
+    } else {
+      actEl.classList.remove("tight"); const ys=[.47,.62,.43,.64,.49,.6,.41,.6,.44], gap=.82/(n-1);
+      actEl.style.setProperty("--cy",(H*.8)+"px"); actEl.style.setProperty("--lw",Math.min(W*gap-18,190)+"px");
+      ACTP=ACT.map((a,i)=>[W*(.09+gap*i),H*ys[i]]);
+    }
+    ACTT=ACT.map((a,i)=>S2+span*(.1+i*.105)); ACTH=span*.04;
+    actStars.forEach((st,i)=>{st.style.transform=`translate(${ACTP[i][0]}px,${ACTP[i][1]}px)`; const lab=st.querySelector(".lab");
+      lab.className="lab "+(narrow?"side":(i<n-1&&ACTP[i+1][1]>ACTP[i][1]?"up":"dn"))});
+    actPaths.forEach((pth,i)=>{const a=ACTP[i],b=ACTP[i+1]; pth.setAttribute("d",`M${a[0]} ${a[1]}L${b[0]} ${b[1]}`); const L=Math.hypot(b[0]-a[0],b[1]-a[1]); actLen[i]=L; pth.style.strokeDasharray=L; pth.style.strokeDashoffset=L});
+    actKey=""; actShown=-1; }
+  /* letters + dots */
+  ORDER.forEach((ch,i)=>{
+    const gl=G[ch],[dx,dy]=row[i],ang=ANG[ch],dir=(i%2?1:-1);
+    const L=letters[ch]; L.el.style.width=(gl.w+160)*k+"px"; L.el.style.height=1140*k+"px"; L.el.style.setProperty("--sw",(1.25/k).toFixed(3)); L.ox=(gl.cx+80)*k; L.oy=(gl.cy+820)*k;
+    const a=.075+i*.014;
+    L.frames=[[0,{x:dx,y:dy,r:ang,s:1,o:.9}],[a,{x:dx,y:dy,r:ang,s:1,o:.9}],[a+.1,{x:dx,y:dy,r:ang+dir*(34+i*7),s:1.08,o:.75}],[a+.2,{x:dx+dir*W*.16,y:dy-H*.12*(i%3-1),r:ang+dir*(120+i*14),s:1.5,o:0}],[1,{x:dx,y:dy,r:ang,s:1,o:0}]];
+    const D=dots[ch],R=gl.r*1.5; D.el.style.width=D.el.style.height=2*R*k+"px"; D.ox=D.oy=R*k;
+    const [bx,by,bt]=bullet[i], sC=dotD/(2*gl.r*k), sE=(F*.092)/(2*gl.r*k), last=ch==="i";
+    const dA=.74+i*.01; D.rad=gl.r*k;
+    D.frames=[[0,{x:dx,y:dy,r:ang,s:1,o:1}],[.35+i*.02,{x:dx,y:dy,r:ang,s:1,o:1}],[bt+.035,{x:bx,y:by,r:0,s:sC,o:1},back],[dA,{x:bx,y:by,r:0,s:sC,o:1}]]
+      .concat(last?[[.875,{x:BRX,y:BRY,r:0,s:BRD/(2*gl.r*k),o:1}],[.965,{x:dotX,y:dotY,r:0,s:sE,o:1},softBack],[1,{x:dotX,y:dotY,r:0,s:sE,o:1}]]
+                  :[]);
+  });
+
+  { /* re-key the last dot from story position to scroll position, then add its stops inside the held beats */
+    const D=dots[ORDER[LAST]], gl=G[ORDER[LAST]], f=D.frames.map(fr=>[sOf(fr[0]),fr[1],fr[2]]), n=f.length, sQ=CLD/(2*gl.r*k), atB=f[n-3][1], Q={x:CLX,y:CLY,r:0,s:sQ,o:1};
+    const sStar=13/(2*gl.r*k), lastP=ACTP[ACTP.length-1], park={x:lastP[0],y:lastP[1],r:0,s:sStar,o:1}, gone={...park,o:0}, sp=SA-S2, walk=[[S2+sp*.12,park],[S2+sp*.2,gone],[SA-.012,gone],[SA-.004,park]];
+    /* from S1 it rides the sentence's curve: same rise, and it grows/slides into the slot of the QDSAC title */
+    const ride=ss=>{const g=BRG(ss); return {x:lerp(atB.x,Q.x,g.e),y:atB.y+g.dy,r:0,s:lerp(atB.s,Q.s,g.e),o:1}}, lin=t=>t, v0=vOfS(S1), v1=vOfS(SB+.035), fr=[];
+    for(let m=1;m<=26;m++)fr.push([sOfV(lerp(v0,v1,m/26)),ride(sOfV(lerp(v0,v1,m/26))),lin]);
+    D.byS=1; D.frames=f.slice(0,n-3).concat([[S1,ride(S1)]],fr,[[S2,Q]],walk,[f[n-2],f[n-1]]); }
+  /* the other five: fly from the cards on a curve, line up after "ships.", then crumble one by one into a crowd */
+  ORDER.forEach((ch,i)=>{ if(i===LAST)return;
+    const D=dots[ch], gl=G[ch], j=i<LAST?i:i-1, P=BROW[j], sd=BRD*1.05/(2*gl.r*k), f=D.frames.map(fr=>[sOf(fr[0]),fr[1],fr[2]]), A=f[f.length-1][1], t0=f[f.length-1][0], t1=S1-.002, seg=[];
+    for(let m=1;m<=10;m++){const u=m/10, e=ease(u), pt=bez(A.x,A.y,P[0],P[1],(j%2?.16:-.12),e); seg.push([lerp(t0,t1,u),{x:pt[0],y:pt[1],r:0,s:lerp(A.s,sd,e),o:1},t=>t])}
+    /* it swells a touch, then comes apart all at once: its pieces start packed inside it and puff outward */
+    const cX=S1+.014+j*.008, big={x:P[0],y:P[1],r:0,s:sd*1.14};
+    D.byS=1; D.bob=1; D.frames=f.concat(seg,[[cX-.009,{x:P[0],y:P[1],r:0,s:sd,o:1}],[cX-.001,{...big,o:1},easeOut],[cX,{...big,o:0},t=>t]]);
+    PJ0[i]=cX; PJW[i]=0; });
+  /* hero copy */
+  hero.frames=[[0,{x:narrow?W*.06:W*.065,y:narrow?H*.12:H*.15,o:1}],[.05,{x:narrow?W*.06:W*.065,y:narrow?H*.12:H*.15,o:1}],[.13,{x:narrow?W*.06:W*.065,y:H*.1,o:0}]];
+  hint.frames=[[0,{x:narrow?W*.06:W*.065,y:H*.9-34,o:1}],[.03,{x:narrow?W*.06:W*.065,y:H*.9-34,o:0}]];
+  { const py=H*.9-34-pnEl.offsetHeight-16; const sx=W*.065+(hintEl.querySelector("span").offsetLeft||0); /* left edge lines up with the word SCROLL */
+    pnote.frames=narrow?[[0,{x:0,y:0,o:0}],[1,{x:0,y:0,o:0}]]:[[0,{x:sx,y:py,o:1}],[.03,{x:sx,y:py,o:0}]]; }
+  for(const key in papers)papers[key].fade=1;
+  for(const t of T){t.el.style.transformOrigin=t.ox+"px "+t.oy+"px";t.last=""}
+  buildParticles(narrow);
+  if(dIdx!=null){fillDetail(dIdx);measureDetail()}
+  dayAnchors(); if(ZS<1)stage.style.transform="scale("+ZS+")"; lastSky=-9;
+  render(cur);
+}
+
+
+/* ---------- QDSAC: the three clouds turn into three words ----------
+   Every word is a halftone made of the same dots the clouds are made of. In the QDSAC stop each
+   dot leaves its cloud on a curved path and settles into a letter; leaving, they go back. */
+function layoutQd(narrow,clubBottom){
+  const dpr=Math.min(2,devicePixelRatio||1); qdCv.width=W*dpr; qdCv.height=H*dpr; qdCv.style.width=W+"px"; qdCv.style.height=H+"px"; qdC.setTransform(dpr,0,0,dpr,0,0);
+  let items;
+  if(!narrow) items=[{t:"understand",cx:W*.745,by:H*.29,w:W*.34,c:1},{t:"use",cx:W*.855,by:H*.565,w:W*.15,c:0},{t:"build",cx:W*.6,by:H*.85,w:W*.24,c:2}];
+  else { const top=clubBottom+H*.03, bot=H*.74, rh=bot-top, fs=Math.min(W*.16,rh*.34);
+    items=[{t:"understand",cx:W*.42,by:top+fs*.95,w:Math.min(W*.66,fs*4.6),c:1},{t:"use",cx:W*.24,by:top+fs*2.05,w:Math.min(W*.24,fs*1.55),c:0},{t:"build",cx:W*.66,by:top+fs*2.3,w:Math.min(W*.36,fs*2.3),c:2}]; }
+  const o=document.createElement("canvas"); o.width=Math.ceil(W); o.height=Math.ceil(H); const g=o.getContext("2d"); g.fillStyle="#000";
+  for(const it of items){ let fs=200; g.font=`400 ${fs}px "Scory Serif"`; fs*=it.w/g.measureText(it.t).width; g.font=`400 ${fs}px "Scory Serif"`; it.fs=fs; it.hw=g.measureText(it.t).width/2;
+    g.fillText(it.t,it.cx-g.measureText(it.t).width/2,it.by); }
+  const st=narrow?5:6, d=g.getImageData(0,0,o.width,o.height).data, R=rng(61), cells=[[],[],[]];
+  for(let y=0;y+st<=o.height;y+=st)for(let x=0;x+st<=o.width;x+=st){ let a=0,n=0; for(let yy=0;yy<st;yy+=2)for(let xx=0;xx<st;xx+=2){a+=d[((y+yy)*o.width+(x+xx))*4+3];n++}
+    a/=n*255; if(a<.06)continue;
+    let best=items.findIndex(it=>{return x>=it.cx-it.hw-st&&x<=it.cx+it.hw+st&&y>=it.by-it.fs*.82&&y<=it.by+it.fs*.3});
+    if(best<0){let bd=1e9; items.forEach((it,k)=>{const dd=Math.abs(it.cx-x)+Math.abs(it.by-it.fs*.35-y); if(dd<bd){bd=dd;best=k}});}
+    cells[best].push([x+st/2,y+st/2,st*.5*Math.sqrt(a)]); }
+  qdNarrow=narrow;
+  items.forEach((it,k)=>{ g.font=`400 ${it.fs}px "Scory Serif"`; const tw=g.measureText(it.t).width; it.L=it.cx-tw/2; it.R=it.cx+tw/2; });
+  const cw=narrow?W*.88:Math.min(W*.24,340);
+  qcEls.forEach((c,k)=>{ const it=items[k]; c.el.style.width=cw+"px"; c.el.classList.toggle("r",!narrow&&k===1); const h=c.el.offsetHeight;
+    if(narrow){c.x=W*.06; c.y=Math.min(H-h-24,Math.max(...items.map(t=>t.by+t.fs*.28))+H*.035)}
+    else if(k===0){c.x=it.L+it.fs*.04; c.y=it.by+it.fs*.3}
+    else if(k===1){c.x=it.L-W*.022-cw; c.y=it.by-it.fs*.62}
+    else {c.x=it.R+W*.022; c.y=it.by-it.fs*.66; if(c.x+cw>W*.97){c.el.style.width=(W*.97-c.x)+"px"}}
+    c.el.style.transform=`translate(${c.x.toFixed(1)}px,${c.y.toFixed(1)}px)`; });
+  QDP=[];
+  items.forEach((it,k)=>{ const src=(clouds[it.c].el._dots||[]).slice(); for(let i=src.length-1;i>0;i--){const j=Math.floor(R()*(i+1));[src[i],src[j]]=[src[j],src[i]]}
+    if(!src.length)return;
+    cells[k].forEach((cl,i)=>{const sd=src[i%src.length]; QDP.push({w:k,c:it.c,sx:sd[0],sy:sd[1],sr:sd[2],tx:cl[0],ty:cl[1],tr:cl[2],d:R()*.38,bend:(R()-.5)*.9})}); });
+  qdDirty=true;
+}
+function qdMix(s){return sstep(SB+.004,SB+.034,s)*(1-sstep(S2-.018,S2-.004,s))}
+const qdA=k=>SB+.038+k*.016, qdIn=(k,s)=>sstep(qdA(k),qdA(k)+.008,s), qdOut=s=>1-sstep(S2-.028,S2-.018,s);
+function renderQdCaps(s){
+  let cur=-1; for(let k=0;k<3;k++)if(qdIn(k,s)>.5)cur=k;
+  qcEls.forEach((c,k)=>{ let o=qdIn(k,s)*qdOut(s)*(1-dMix); if(qdNarrow){o=sstep(qdA(k),qdA(k)+.007,s)*qdOut(s)*(1-dMix); if(k<2)o*=1-sstep(qdA(k+1)-.007,qdA(k+1)-.001,s)}
+    const vis=o>.004?1:0; if(vis!==c.vis){c.el.style.visibility=vis?"inherit":"hidden";c.vis=vis}
+    const os=o.toFixed(3); if(os!==c.lo){c.el.style.opacity=os;c.lo=os} });
+  const hl=qdNarrow?qdOut(s)*sstep(qdA(0),qdA(0)+.008,s):0; for(let k=0;k<3;k++)qdWA[k]=1-hl*(k===cur?0:.6);
+}
+const QB=[],QU=[];
+function drawQd(s){
+  if(qdM<=0){ if(qdDirty){qdC.clearRect(0,0,W,H);qdDirty=false} return }
+  qdC.clearRect(0,0,W,H); qdDirty=true;
+  const cp=clouds.map(c=>{const v=sample(c,s);return [cloudX(c.ci,v.x-mx*c.dp),v.y-my*c.dp,v.o??1]});
+  qdC.fillStyle="rgb(246,241,228)";
+  const settled=[new Path2D(),new Path2D(),new Path2D()], any=[0,0,0];
+  for(const q of QDP){
+    const u=reduce?(qdM>.5?1:0):clamp((qdM-q.d)/.6,0,1); if(u<=0)continue;
+    if(u>=1){settled[q.w].moveTo(q.tx+q.tr,q.ty);settled[q.w].arc(q.tx,q.ty,q.tr,0,6.283);any[q.w]=1;continue}
+    const C=cp[q.c], e=ease(u), pt=bez(C[0]+q.sx,C[1]+q.sy,q.tx,q.ty,q.bend,e), r=Math.max(.3,lerp(q.sr,q.tr,e));
+    const k=Math.max(1,Math.min(12,Math.round(lerp(.8*C[2],.7,e)*15))); const P=QB[k]||(QB[k]=new Path2D()); P.moveTo(pt[0]+r,pt[1]); P.arc(pt[0],pt[1],r,0,6.283); QU[k]=1;
+  }
+  for(let k=1;k<13;k++)if(QU[k]){qdC.globalAlpha=k/15; qdC.fill(QB[k]); QB[k]=null; QU[k]=0}
+  for(let k=0;k<3;k++)if(any[k]){qdC.globalAlpha=.7*qdWA[k]; qdC.fill(settled[k])}
+  qdC.globalAlpha=1;
+}
+
+/* ---------- sky, particles, pointer ---------- */
+const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
+const SKIES={dawn:["#aebbe8","#cfd2ee","#f1dccf","#f8cbab"],noon:["#7fb2ee","#a9cdf4","#d6e8f8","#f3f7fb"],late:["#86abe6","#bccdea","#f1dfc0","#f8d49c"],golden:["#7c8fd0","#c3b2d2","#f6c79a","#fbb96f"],dusk:["#4f4f9e","#9a68a6","#ee8f6c","#f8c07c"],twilight:["#151a47","#2c2d70","#62467f","#b96a6c"],night:["#080a20","#11153a","#22255c","#39316c"],predawn:["#26336f","#3f4c8f","#6d6fa8","#ad8fa8"],sunrise:["#44549a","#7078b4","#d8a3a8","#f6bf95"]};
+for(const key in SKIES)SKIES[key]=SKIES[key].map(hex);
+/* the sky runs one whole day by how far down the page you are: morning, a long day, sunset by the bridge,
+   night for the stars and the first half of the notes, the blue before dawn, and the next morning at Contact */
+let SKYK=[[0,"dawn"],[1,"dawn"]], DK={};
+function dayAnchors(){
+  const fS=s=>(s<SH?vOfS(s):vOfS(s)+RV)/TOTV, fQ=q=>(VSH+RV*q)/TOTV;
+  const vis=t=>{let a=null,z=null; for(let i=0;i<=1500;i++){const s=i/1500,o=sample(t,t.byS?s:storyP(s)).o??1; if(o>.02){if(a===null)a=s;z=s}} return [a,z]};
+  const capOut=fS(vis(cap)[1]), b2In=fS(vis(b2)[0]), clubIn=fS(vis(club)[0]), recEnd=fQ(1), conIn=fS(vis(T.find(t=>t.el.id==="contact"))[0]);
+  /* sunset happens between the Work caption leaving and the bridge line arriving; sunrise between the last note and Contact. The text changes colour only in those gaps, when there is no copy on screen */
+  DK={noon:fS(sOf(.12)),late:capOut-.02,golden:(capOut+b2In)/2,dusk:b2In+.006,twi:clubIn,night:fS(S2+.01),n2:fQ(.06),pre:fQ(.42),pre2:recEnd,dawn:conIn,
+      fgA:capOut+.004,fgA2:b2In-.004,fgB:recEnd+.001,fgB2:lerp(recEnd,conIn,.7)};
+  SKYK=[[0,"dawn"],[DK.noon*.35,"dawn"],[DK.noon,"noon"],[DK.late,"noon"],[(DK.late+DK.golden)/2,"late"],[DK.golden,"golden"],[DK.dusk,"dusk"],[DK.twi,"twilight"],[DK.night,"night"],[DK.n2,"night"],[DK.pre,"predawn"],[DK.pre2,"sunrise"],[DK.dawn,"dawn"],[1,"dawn"]];
+}
+function skyCols(p){let i=1; while(i<SKYK.length-1&&SKYK[i][0]<p)i++; const A=SKYK[i-1],B=SKYK[i],u0=clamp((p-A[0])/(B[0]-A[0]||1),0,1),u=lerp(u0,sstep(0,1,u0),p>DK.night?.12:.55);
+  return SKIES[A[1]].map((ca,n)=>mix(ca,SKIES[B[1]][n],u))}
+const dayF=s=>(s<SH?vOfS(s):vOfS(s)+RV*(s>SH?1:clamp(recQ,0,1)))/TOTV;
+const starK=t=>1-sstep(DK.n2,DK.pre2,t);
+const INK=[22,22,29], LIGHT=[246,241,228], STAR=[255,246,224];
+const mix=(a,b,t)=>[0,1,2].map(i=>Math.round(lerp(a[i],b[i],t)));
+const tint=document.getElementById("tint"); let skyStr="",fgStr="",lastSky=-9,lastTint="",lastGlow="";
+const glow=document.getElementById("glow"); const themeMeta=document.querySelector('meta[name="theme-color"]');
+function sky(p){
+  p=lerp(p,(DK.noon+DK.late)/2,dMix); if(Math.abs(p-lastSky)<.0006)return; lastSky=p;
+  const c=skyCols(p).map(v=>"rgb("+v.join(",")+")");
+  const str=`linear-gradient(180deg,${c[0]} 0%,${c[1]} 36%,${c[2]} 74%,${c[3]} 100%)`;
+  if(str!==skyStr){stage.style.background=str;skyStr=str; /* the browser bars and the strip under them take the sky colour too */ document.documentElement.style.background=c[3]; if(themeMeta)themeMeta.content=c[0]}
+  const fg="rgb("+mix(INK,LIGHT,sstep(DK.fgA,DK.fgA2,p)*(1-sstep(DK.fgB,DK.fgB2,p))).join(",")+")"; if(fg!==fgStr){stage.style.setProperty("--fg",fg);fgStr=fg}
+  const tv=(sstep(DK.twi,DK.night,p)*(1-sstep(DK.n2,DK.pre,p))*.5).toFixed(2); if(tv!==lastTint){tint.style.opacity=tv;lastTint=tv}
+  const gv=(sstep(DK.late,DK.golden,p)*(1-sstep(DK.dusk,DK.night,p)*.92)+sstep(DK.pre,DK.pre2,p)*.32+sstep(DK.pre2,DK.dawn,p)*.2).toFixed(2); if(gv!==lastGlow){glow.style.opacity=gv;lastGlow=gv}
+}
+
+function buildParticles(narrow){
+  const per=narrow?60:115, r=rng(77); PT=[];
+  ORDER.forEach((ch,i)=>{for(let n=0;n<per;n++){const a=r()*6.283,rad=Math.sqrt(r())*.82;
+    PT.push({i,ox:Math.cos(a)*rad,oy:Math.sin(a)*rad,c:Math.floor(r()*3),cu:.5+(r()-.5)*.56,cv:.52+(r()-.5)*.3,d:r()*1.25,du:.85+r()*.55,bend:(r()-.5)*.7,
+      sx:r(),sy:Math.pow(r(),1.5)*.8,ss:.5+r()*1.2,ph:r()*6.283,sp:.5+r()*1.7,pj:(PJ0[i]??.775)+r()*(PJW[i]??.05),pd:.03+r()*.02,per,bd:.024+r()*.012,pf:(narrow?.65:1)*(50+r()*80),cx:.06+.88*r(),cy:.64+.27*Math.pow(r(),.85),cs:1.5+r()*1.3,rs:SB-.012+r()*.012,st:S2-.008+r()*.03});}});
+  for(const q of PT){ if(q.i===LAST)continue; const v=sample(dots[ORDER[q.i]],q.pj), rr=dots[ORDER[q.i]].rad*(v.s??1); q.x0=v.x+q.ox*rr; q.y0=v.y+q.oy*rr; }
+  { /* the crowd takes seats: curved rows under the sentence, ends bending toward it, two aisles */
+    const NL=PT.filter(q=>q.i!==LAST), rows=7, xc=W*.5, seats=[], lens=[];
+    for(let k=0;k<rows;k++)lens.push(W*(narrow?(.36+k*.014):(.23+k*.035)));
+    const tot=lens.reduce((a,b)=>a+b*2,0);
+    for(let k=0;k<rows;k++){ const hw=lens[k], n=Math.round(NL.length*hw*2/tot), yk=H*((narrow?.655:.62)+k*(narrow?.04:.045));
+      for(let m=0;m<n;m++){ const t=(m+.5)/n*2-1; if(Math.abs(Math.abs(t)-.36)<.05)continue; const x=xc+t*hw; seats.push([x+(r()-.5)*2, yk-(narrow?.03:.07)*H*t*t+(r()-.5)*2]); } }
+    while(seats.length<NL.length)seats.push(seats[Math.floor(r()*seats.length)]);
+    for(let i=seats.length-1;i>0;i--){const j=Math.floor(r()*(i+1));[seats[i],seats[j]]=[seats[j],seats[i]]}
+    NL.forEach((q,i)=>{q.ax=seats[i][0]; q.ay=seats[i][1]}); }
+  const dpr=1; fx.width=W*dpr; fx.height=H*dpr; fx.style.width=W+"px"; fx.style.height=H+"px"; fc.setTransform(dpr,0,0,dpr,0,0);
+}
+const fx=document.getElementById("fx"), fc=fx.getContext("2d");
+const intro={on:false,t0:0,m:[1,1,1,1,1,1]}; let fxDirty=false;
+function bez(ax,ay,bx,by,bend,e){const mx=(ax+bx)/2-(by-ay)*bend,my=(ay+by)/2+(bx-ax)*bend,f=1-e;return [f*f*ax+2*f*e*mx+e*e*bx, f*f*ay+2*f*e*my+e*e*by]}
+function drawParticles(p,now,s){
+  if(!W||!H||!CDIM.length)return;
+  fc.clearRect(0,0,W,H); fxDirty=true;
+  if(intro.on){
+    const tau=(now-intro.t0)/1000, arrived=[0,0,0,0,0,0], cp=clouds.map(c=>{const v=sample(c,p);return {x:cloudX(c.ci,v.x),y:v.y}});
+    for(const q of PT){
+      const u=(tau-q.d)/q.du, A=cp[q.c], ax=A.x+q.cu*CDIM[q.c][0], ay=A.y+q.cv*CDIM[q.c][1];
+      if(u>=1){arrived[q.i]++;continue}
+      const rad=dots[ORDER[q.i]].rad, bx=ROW[q.i][0]+q.ox*rad, by=ROW[q.i][1]+q.oy*rad, e=u<=0?0:ease(u), pt=bez(ax,ay,bx,by,q.bend,e);
+      const k=Math.round(sstep(.25,.75,e)*7)+(u<=0?8:0), P=IB[k]||(IB[k]=new Path2D()), r=lerp(1.5,2.6,e); P.moveTo(pt[0]+r,pt[1]); P.arc(pt[0],pt[1],r,0,6.283); IU[k]=1;
+    }
+    /* one fill per colour step instead of one per particle (Safari pays per fill) */
+    for(let k=0;k<16;k++)if(IU[k]){const c=mix(STAR,INK,(k%8)/7); fc.fillStyle=`rgba(${c[0]},${c[1]},${c[2]},${k>7?.85:1})`; fc.fill(IB[k]); IB[k]=null; IU[k]=0}
+    for(let i=0;i<6;i++)intro.m[i]=Math.pow(arrived[i]/PT[0].per,.6);
+    if(tau>2.75){intro.on=false;intro.m=[1,1,1,1,1,1];stage.classList.remove("intro")}
+    return;
+  }
+  const tw=now/1000, sk=starK(dayF(s)), lastA=sstep(.9,.975,p)*sk, cpts=clouds.map(c=>{const v=sample(c,s);return [cloudX(c.ci,v.x-mx*c.dp),v.y-my*c.dp]});
+  for(const q of PT){
+    const ex=q.sx*W, ey=q.sy*H; let x,y,rad,al,c=STAR;
+    if(q.i===LAST){ if(lastA<=0)continue; x=ex;y=ey;rad=q.ss;al=lastA*(.62+.38*Math.sin(tw*q.sp+q.ph)); }
+    else{ const u1=(s-q.pj)/q.bd; if(u1<=0)continue; const u2=(s-q.rs)/q.pd, cx=q.ax, cy=q.ay;
+      if(u2<=0){ const e=1-Math.pow(1-Math.min(1,u1),2.2), f=1-e, kx=q.x0+q.ox*q.pf, ky=q.y0+q.oy*q.pf;
+        x=f*f*q.x0+2*f*e*kx+e*e*cx; y=f*f*q.y0+2*f*e*ky+e*e*cy+Math.sin(tw*q.sp+q.ph)*1.3*e; rad=lerp(2.2,q.cs,e); al=lerp(1,.86,e); }
+      else if(u2<1){ const C=cpts[q.c], e=ease(u2), pt=bez(cx,cy,C[0]+q.cu*CDIM[q.c][0],C[1]+q.cv*CDIM[q.c][1],q.bend*.6,e); x=pt[0]; y=pt[1]; rad=lerp(q.cs,1.3,e); al=.86*(1-sstep(.6,1,u2)); }
+      else { const u3=(s-q.st)/.02; if(u3<=0)continue; x=ex; y=ey; rad=q.ss; al=sstep(0,1,u3)*(.62+.38*Math.sin(tw*q.sp+q.ph))*sk; } }
+    const k=Math.min(15,Math.round(al*15)); if(k<=0)continue; const P=PB[k]||(PB[k]=new Path2D()); P.moveTo(x+rad,y); P.arc(x,y,rad,0,6.283); PU[k]=1;
+  }
+  /* batched by alpha: about 15 fills a frame instead of several hundred */
+  fc.fillStyle="rgb(255,246,224)";
+  let drew=false; for(let k=1;k<16;k++)if(PU[k]){drew=true; fc.globalAlpha=k/15; fc.fill(PB[k]); PB[k]=null; PU[k]=0}
+  fc.globalAlpha=1; return drew;
+}
+const PB=[],PU=[],IB=[],IU=[];
+
+let mxT=0,myT=0,mx=0,my=0,ptx=-9999,pty=-9999,pushActive=false;
+addEventListener("pointermove",e=>{if(e.pointerType!=="mouse")return; ptx=e.clientX/ZS; pty=e.clientY/ZS; mxT=ptx/W*2-1; myT=pty/H*2-1; ptrMoved=performance.now()},{passive:true});
+document.addEventListener("pointerleave",()=>{ptx=pty=-9999;mxT=myT=0});
+
+/* ---------- scroll engine ----------
+   Scroll position s runs 0..1. The story position p follows it, except for one held stop
+   (the QDSAC page) where p waits while s keeps moving. */
+const HOLD_P=.875,S1=.565,SB=.659,S2=.78,SA=.888;
+/* the page scrolls through r (0..1). r maps onto the story's own scroll s, which waits at SH
+   while the recognition belt runs on its own progress q */
+const BASEV=1015, SH=SA+.004;
+/* vh of page scroll per unit of s, beat by beat: the bridge, the QDSAC stop and Activity get more room */
+const KS=[0,S1,SB,S2,SH,1], KM=[.78,1.6,1.4,2.2,1], KV=[0]; for(let i=0;i<5;i++)KV.push(KV[i]+(KS[i+1]-KS[i])*BASEV*KM[i]);
+const VSH=KV[4]; let TOTV=KV[5]+480;
+function recomputeMap(){TOTV=KV[5]+RV;document.getElementById("track").style.height=(TOTV+100)+"vh"}
+const vOfS=s=>{let i=0;while(i<4&&s>KS[i+1])i++;return KV[i]+(s-KS[i])*BASEV*KM[i]};
+const sOfV=v=>{let i=0;while(i<4&&v>KV[i+1])i++;return KS[i]+(v-KV[i])/(BASEV*KM[i])};
+const sOfR=r=>{const v=r*TOTV;return v<=VSH?sOfV(v):v<=VSH+RV?SH:sOfV(v-RV)};
+const qOfR=r=>(r*TOTV-VSH)/RV;
+const rOfS=s=>(s<SH?vOfS(s):vOfS(s)+RV)/TOTV;
+const storyP=s=>s<=S1?s/S1*HOLD_P:s<=SA?HOLD_P:HOLD_P+(s-SA)/(1-SA)*(1-HOLD_P);
+const sOf=p=>p<=HOLD_P?p/HOLD_P*S1:SA+(p-HOLD_P)/(1-HOLD_P)*(1-SA);
+function sample(t,p){
+  const f=t.frames; if(p<=f[0][0])return f[0][1]; const n=f.length; if(p>=f[n-1][0])return f[n-1][1];
+  let i=1; while(f[i][0]<p)i++; const A=f[i-1],B=f[i]; let u=(p-A[0])/(B[0]-A[0]||1); u=t.lin?u:(B[2]||ease)(u);
+  const a=A[1],b=B[1],o={}; for(const key in b)o[key]=lerp(a[key]??b[key],b[key],u); return o;
+}
+let ribEl=null, ribOn=false;
+function ribSync(){ if(!ribEl)ribEl=document.getElementById("awwwards"); if(!ribEl)return; const on=(con.o||0)>.6&&dIdx==null; if(on!==ribOn){ribOn=on; ribEl.classList.toggle("on",on); const a=ribEl.querySelector("a"); if(a)a.tabIndex=on?0:-1} }
+function render(s){
+  if(!W||!H)return;
+  ribSync();
+  const p=storyP(s); sky(dayF(s)); pushActive=false; renderAct(s); renderRec();
+  qdM=qdMix(s); for(const c of clouds)c.om=1-.55*qdM; renderQdCaps(s);
+  if(dMix!==lastDM){fx.style.opacity=(1-dMix).toFixed(3);navEl.style.opacity=(1-dMix).toFixed(3);navEl.style.visibility=dMix>.98?"hidden":"visible";navEl.style.pointerEvents=dMix>.3?"none":"auto";lastDM=dMix}
+  for(const t of T){ if(!t.frames.length)continue; const v=sample(t,t.byS?s:p); let o=v.o??1, rot=v.r||0;
+    if(t.fade)o*=1-dMix; if(t.om!=null)o*=t.om;
+    const h=v.h||0; let x=v.x-mx*t.dp, y=v.y-my*t.dp, sc=(v.s??1)*(1+h*.035);
+    if(t.dot===LAST&&recMix>0){const e=ease(recMix); x=lerp(x,RCX,e); y=lerp(y,RCY,e); sc=lerp(sc,RCD/(2*t.rad),e); o=lerp(o,1,e)}
+    if(t.dot!=null){
+      const want=(dIdx===t.dot&&dT===1)?1:0; if(Math.abs(want-t.dm)>.002){t.dm+=(want-t.dm)*.12;pushActive=true}else t.dm=want;
+      if(t.dm>0||dMix>0){const e=ease(t.dm); o=lerp(o*(1-dMix),1,e); x=lerp(x,DX,e); y=lerp(y,DY,e); sc=lerp(sc,DD/(2*t.rad),e); rot=lerp(rot,0,e)}
+    }
+    t.o=o;
+    if(o<.004){ if(t.vis!==0){t.el.style.visibility="hidden";t.vis=0} continue }
+    if(t.vis!==1){t.el.style.visibility="visible";t.vis=1}
+    if(t.bob&&s>S1-.03&&s<SB){ y+=Math.sin(performance.now()/950+t.dot*1.7)*3.2; x+=Math.cos(performance.now()/1300+t.dot)*1.6; pushActive=true }
+    if(t.dot!=null){
+      sc*=intro.m[t.dot];
+      const dx=x-ptx, dy=y-pty, dist=Math.hypot(dx,dy), R=Math.max(90,t.rad*3.4); let tx=0,ty=0;
+      if(dist<R&&dist>.01){const f=Math.pow(1-dist/R,2)*Math.max(22,t.rad*1.2*Math.min(1,(v.s??1)+.35)); tx=dx/dist*f; ty=dy/dist*f}
+      t.px+=(tx-t.px)*.16; t.py+=(ty-t.py)*.16; if(Math.abs(tx-t.px)+Math.abs(ty-t.py)>.05)pushActive=true; x+=t.px; y+=t.py;
+    }
+    /* during the recognition hold the story clock stands still, but the clouds keep going with the scroll at their usual pace (and keep that offset afterwards) */
+    if(t.ci!=null){const hq=clamp(recQ,0,1)*RV/BASEV; x-=t.X*hq; y-=t.Y*hq; t.bx=x;t.by=y;x=cloudX(t.ci,x)}
+    const tf=`translate3d(${(x-t.ox).toFixed(1)}px,${(y-t.oy).toFixed(1)}px,0) rotate(${rot.toFixed(2)}deg) scale(${sc.toFixed(3)})`;
+    if(tf!==t.last){t.el.style.transform=tf;t.last=tf}
+    const os=o.toFixed(3); if(os!==t.lo){t.el.style.opacity=os;t.lo=os}
+    if(t.sh&&h!==t.lh){t.lh=h;const d=7+h*46, q=rot*Math.PI/180; t.sh.style.transform=`translate(${(d*Math.sin(q)).toFixed(1)}px,${(d*Math.cos(q)).toFixed(1)}px) scale(${(1+h*.07).toFixed(3)})`; t.sh.style.opacity=(.4-h*.22).toFixed(3)}
+  }
+  drawQd(s);
+}
+let cur=0,target=0,rT=0,rC=0,lastDM=-1,ptrMoved=0; const navEl=document.getElementById("nav");
+
+/* ---------- project intro (opens over the sky) ---------- */
+let dIdx=null,dT=0,dMix=0,DX=0,DY=0,DD=10;
+const detEl=document.getElementById("detail"), wrapEl=detEl.querySelector(".wrap");
+let shotOrder=[],shotPose=[],flipping=false;
+function poseShots(pre){
+  wrapEl.querySelectorAll(".shot").forEach(el=>{const k=+el.dataset.k, pos=shotOrder.indexOf(k), q=shotPose[pos];
+    el.style.zIndex=10-pos; el.style.transitionDelay=pre?"0s":(.12+pos*.09)+"s";
+    el.style.transform=pre?`translate(${W*.7}px,${q[1]+H*.12}px) rotate(${q[2]+22}deg)`:`translate(${q[0]}px,${q[1]}px) rotate(${q[2]}deg)`;
+    if(pre){el.style.transition="none";void el.offsetWidth;el.style.transition=""}});
+}
+function flipShots(){
+  if(flipping||shotOrder.length<2)return; flipping=true;
+  const top=wrapEl.querySelector('.shot[data-k="'+shotOrder[0]+'"]'), q=shotPose[0], w=parseFloat(getComputedStyle(wrapEl).getPropertyValue("--Ws"));
+  top.style.transitionDelay="0s"; top.style.transform=`translate(${q[0]+w*.78}px,${q[1]-w*.08}px) rotate(${q[2]+13}deg)`;
+  setTimeout(()=>{shotOrder.push(shotOrder.shift()); wrapEl.querySelectorAll(".shot").forEach(el=>{const pos=shotOrder.indexOf(+el.dataset.k),p=shotPose[pos];el.style.zIndex=10-pos;el.style.transitionDelay="0s";el.style.transform=`translate(${p[0]}px,${p[1]}px) rotate(${p[2]}deg)`}); setTimeout(()=>flipping=false,380)},330);
+}
+function measureDetail(){
+  const h2=wrapEl.querySelector("h2"), sl=wrapEl.querySelector(".slot"); if(!sl)return;
+  const Ft=parseFloat(getComputedStyle(h2).fontSize), r=sl.getBoundingClientRect(); DD=Ft*.3; DX=r.left/ZS-Ft*.29; DY=r.top/ZS-Ft*.245;
+}
+const shotReady=new Set(), shotWait={};
+function loadShot(src){ if(shotReady.has(src))return Promise.resolve();
+  return shotWait[src]||(shotWait[src]=new Promise(res=>{const im=new Image(); im.decoding="async";
+    const done=()=>{shotReady.add(src);res()}; im.onload=()=>(im.decode?im.decode().catch(()=>{}):Promise.resolve()).then(done); im.onerror=done; im.src=src}))}
+function fillDetail(i){
+  const p=PROJECTS[i], n=PROJECTS.length, nx=(i+1)%n;
+  const hasS=!!(p.shots&&p.shots.length), nS=hasS?p.shots.length:0, stepK=nS>3?.15:.17;
+  const avail=hasS?W:Math.min(W,1180), padL=clamp(W*.065,20,96), padR=clamp(W*.055,20,84), GAP=clamp(W*.05,40,96), SPREAD=1.14;
+  let tw=clamp(W*.4,440,600), Ws=hasS?Math.min((avail-padL-padR-GAP-tw)/SPREAD,720,(H*.74)/(.62+stepK*(nS-1))):0;
+  const wide=hasS?Ws>=320:false; if(hasS&&!wide){Ws=Math.min(W-2*padL-8,520); tw=avail-2*padL}
+  if(!hasS)tw=avail-2*padL;
+  wrapEl.classList.toggle("has-shots",hasS); wrapEl.classList.toggle("side",wide); wrapEl.style.setProperty("--tw",tw+"px");
+  const longest=Math.max(...p.t.split(" ").map(x=>x.length)), fitFt=(wide?tw:avail-2*padL)/(longest*.5+.6);
+  wrapEl.style.setProperty("--Ft",Math.min(clamp(W*(W/H<.85?.125:(hasS?.07:.088))*(p.t.length>20?.68:1),34,132),fitFt)+"px");
+  let shotsHTML=""; shotOrder=[]; shotPose=[];
+  if(hasS){
+    const n=p.shots.length, step=Ws*(wide?stepK:(n>3?.2:.25)), rots=[-2.6,3.2,-1.6,2.4], xs=[0,.06,-.045,.04]; let Hs=0;
+    shotsHTML=p.shots.map((key,k)=>{const sh=SHOTS[key],h=Math.round(Ws*sh.h/sh.w),amp=Math.max(5,Ws*.012),id="sc"+(uid++);
+      const rim=tornPath(Ws,h,31+k*7+i*13,0,amp*.5,8), body=tornPath(Ws,h,38+k*7+i*13,amp*.6,amp*.95,6);
+      shotPose.push([xs[k]*Ws,step*k,rots[k]]); shotOrder.push(k); Hs=Math.max(Hs,step*k+h);
+      return `<div class="shot" data-k="${k}"><svg width="${Ws}" height="${h}" viewBox="0 0 ${Ws} ${h}"><defs><clipPath id="${id}"><path d="${body}"/></clipPath></defs><path d="${rim}" fill="#fff"/>${sh.lq?`<image href="${sh.lq}" width="${Ws}" height="${h}" preserveAspectRatio="xMidYMid slice" clip-path="url(#${id})"/>`:""}<image class="hi${shotReady.has(sh.src)?" on":""}" data-src="${sh.src}" href="${sh.src}" width="${Ws}" height="${h}" preserveAspectRatio="xMidYMid slice" clip-path="url(#${id})"/></svg></div>`}).join("");
+    wrapEl.style.setProperty("--Ws",Ws+"px"); wrapEl.style.setProperty("--Hs",(Hs+34)+"px");
+    shotsHTML=`<div class="shots" role="button" tabindex="0" aria-label="Screenshots of ${p.t}. Press to flip through.">${shotsHTML}<div class="tip">Click to flip through</div></div>`;
+  }
+  wrapEl.innerHTML=`<div class="topbar"><button class="back" type="button">Back to all work</button><button class="next" type="button" aria-label="Next project: ${PROJECTS[nx].t}">Next project</button></div><div class="idx">0${i+1} / 0${n}</div><h2><i class="slot"></i>${p.t}</h2><p class="lead">${p.lead}</p>${wide?"":shotsHTML}<dl>${p.facts.map(f=>`<div><dt>${f[0]}</dt><dd>${f[1]}</dd></div>`).join("")}</dl>${p.credit?`<div class="credit">${p.credit.map(c=>`<p>${c}</p>`).join("")}</div>`:""}<div class="acts">${p.links.map(l=>`<a href="${l[1]}" target="_blank" rel="noopener">${l[0]}</a>`).join("")}</div>${wide?shotsHTML:""}`;
+  /* until a screenshot arrives its sheet shows a tiny blurred preview; the sharp one fades in over it */
+  wrapEl.querySelectorAll("image.hi:not(.on)").forEach(im=>loadShot(im.dataset.src).then(()=>im.classList.add("on")));
+  const st=wrapEl.querySelector(".shots");
+  if(st){ poseShots(true); requestAnimationFrame(()=>requestAnimationFrame(()=>poseShots(false)));
+    st.addEventListener("click",flipShots); st.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();flipShots()}}); }
+  wrapEl.querySelector(".back").addEventListener("click",()=>closeDetail());
+  wrapEl.querySelector(".next").addEventListener("click",()=>openDetail(nx));
+  wrapEl.classList.remove("in"); void wrapEl.offsetWidth; wrapEl.classList.add("in"); detEl.scrollTop=0;
+}
+/* each project has its own address, #work/celk, so a link can open it and the browser's Back button closes it */
+const SLUGS={"Scory IB":"scory-ib","Celk":"celk","Blue Scoops":"blue-scoops","Type + Gradients":"type-gradients","Games that classmates love":"games","The Grand Peninsula":"grand-peninsula"};
+const slugOf=i=>SLUGS[PROJECTS[i].t]||("project-"+(i+1));
+/* section addresses match the nav links (#qdsac, #activity, #recognition); the short internal names still work */
+const HASH={top:"",about:"about",work:"work",club:"qdsac",act:"activity",rec:"recognition",contact:"contact"};
+const SEC_OF={about:"about",work:"work",qdsac:"club",club:"club",activity:"act",act:"act",recognition:"rec",rec:"rec",contact:"contact"};
+function parseHash(){const h=decodeURIComponent(location.hash.replace(/^#/,"")); if(!h||h==="top")return{sec:"top"};
+  const m=h.match(/^work\/(.+)$/); if(m){const i=PROJECTS.findIndex((p,k)=>slugOf(k)===m[1]); if(i>=0)return{sec:"work",det:i}}
+  return{sec:SEC_OF[h]||null}}
+let detPushed=false;
+function setHash(h,push){try{history[push?"pushState":"replaceState"](push?{pyhe:1}:history.state,"",h?"#"+h:location.pathname+location.search)}catch(e){}}
+/* while a project is open, everything behind it is inert: Tab stays inside the project */
+const textMain=document.getElementById("text-version"); if(textMain)textMain.querySelectorAll("a").forEach(a=>a.tabIndex=-1);
+const progEl=document.getElementById("prog");
+function setInert(on){[...stage.children].forEach(c=>{if(c!==detEl)c.inert=on}); if(textMain)textMain.inert=on}
+function openDetail(i,fromRoute){
+  if(intro.on)return; const was=dIdx;
+  if(!fromRoute){if(was==null){setHash("work/"+slugOf(i),true);detPushed=true}else setHash("work/"+slugOf(i),false)}
+  dIdx=i; dT=1; fillDetail(i); setInert(true); detEl.classList.add("open"); detEl.setAttribute("aria-hidden","false");
+  document.documentElement.style.overflow="hidden"; measureDetail(); pushActive=true;
+  detEl.tabIndex=-1; detEl.focus({preventScroll:true});
+}
+function closeDetail(fromRoute){
+  if(dIdx==null)return;
+  /* closing by hand steps back through the entry we added, so Back and the close button agree */
+  if(fromRoute!==true&&detPushed&&history.state&&history.state.pyhe){detPushed=false;history.back();return}
+  if(fromRoute!==true&&/^#work\//.test(location.hash))setHash("work",false);
+  detPushed=false; setInert(false); const was=dIdx; dT=0; dIdx=null; detEl.classList.remove("open"); detEl.setAttribute("aria-hidden","true");
+  document.documentElement.style.overflow=""; pushActive=true; const c=cards[was]; if(c)c.el.focus({preventScroll:true});
+}
+detEl.addEventListener("scroll",()=>{measureDetail();pushActive=true},{passive:true});
+addEventListener("keydown",e=>{if(e.key==="Escape"){if(focusNote)setFocus(null);else closeDetail()}});
+
+/* which section are we in: the nav item for it gets a small dot */
+const navAs=[...document.querySelectorAll("#nav a[data-go]")]; let navOn="";
+function navMark(s,q){
+  const k= q>0&&q<1?"rec" : s>=SH&&q>=1?"contact" : s>=S2?"act" : s>=S1?"club" : s>=sOf(.42)?"work" : s>=sOf(.2)?"about" : "";
+  if(k===navOn)return; navOn=k; navAs.forEach(a=>a.classList.toggle("on",a.dataset.go===k));
+  if(booted&&dIdx==null&&!/^#work\//.test(location.hash)&&location.hash!==(HASH[k]?"#"+HASH[k]:""))setHash(HASH[k],false);
+}
+function readScroll(){const max=document.documentElement.scrollHeight-innerHeight; rT=max>0?clamp(scrollY/max,0,1):0; target=sOfR(rT)}
+function tick(now){
+  let need=intro.on||pushActive;
+  if(intro.on&&rT>.012){intro.on=false;intro.m=[1,1,1,1,1,1];stage.classList.remove("intro")}
+  const d=rT-rC; if(Math.abs(d)>.000015){rC=reduce?rT:rC+d*.14;need=true} cur=sOfR(rC); navMark(cur,qOfR(rC)); {const pw=rC.toFixed(4); if(pw!==tick.pw){tick.pw=pw; progEl.style.transform="scaleX("+pw+")"}}
+  {const q=qOfR(rC); if(q!==recQ){recQ=q;need=true}} {const dt=clamp((now-(tick.l||now))/16.67,.25,3); tick.l=now; if(stepRec(dt))need=true}
+  if(Math.abs(mxT-mx)+Math.abs(myT-my)>.0006){mx+=(mxT-mx)*.07;my+=(myT-my)*.07;need=true}
+  if(now-ptrMoved<400)need=true;
+  if(Math.abs(dT-dMix)>.001){dMix+=(dT-dMix)*(dT>dMix?.24:.11);need=true}else dMix=dT; /* opening: the scene clears quickly so its words never sit under the project text */
+  let ptLive=false; if(intro.on||storyP(cur)>.76)ptLive=drawParticles(storyP(cur),now,cur)!==false; else if(fxDirty){fc.clearRect(0,0,W,H);fxDirty=false}
+  if(need)render(cur);
+  if(!reduce&&W>0){const dt=Math.min(.1,(now-(tick.c||now))/1000); tick.c=now;
+    for(const t of clouds){CDR[t.ci]-=dt*W*(.0028+.00022*t.dp); if(t.bx==null||t.vis!==1)continue;
+      const tf=`translate3d(${(cloudX(t.ci,t.bx)-t.ox).toFixed(1)}px,${(t.by-t.oy).toFixed(1)}px,0) rotate(0.00deg) scale(1.000)`; if(tf!==t.last){t.el.style.transform=tf;t.last=tf}}}
+  /* the loop idles when nothing is moving: full speed while the page eases, particles play or notes swing;
+     a slow 20 fps while only the clouds drift (a few pixels a second); 4 fps when nothing is on screen to move */
+  const hot=need||intro.on||ptLive, drift=!reduce&&clouds.some(t=>t.vis===1);
+  if(hot)requestAnimationFrame(tick); else loopT=setTimeout(()=>{loopT=0;requestAnimationFrame(tick)},drift?50:250);
+}
+let loopT=0; function wake(){if(loopT){clearTimeout(loopT);loopT=0;requestAnimationFrame(tick)}}
+["scroll","wheel","pointermove","pointerdown","touchstart","keydown","resize","focusin","popstate","hashchange"].forEach(ev=>addEventListener(ev,wake,{passive:true,capture:true}));
+addEventListener("scroll",readScroll,{passive:true});
+function goSec(g,instant){const max=document.documentElement.scrollHeight-innerHeight;const m={top:0,about:sOf(.345),work:sOf(.665),club:(qdA(2)+.008+S2-.028)/2,act:AP0()+(.3/ACT.length)*(AP1()-AP0()),contact:1};
+  scrollTo({top:max*(g==="rec"?(VSH+RV*recLandQ())/TOTV:rOfS(m[g])),behavior:instant||reduce?"auto":"smooth"})}
+/* where the nav lands in In their words: the first note must be whole on screen (on a phone it would otherwise hang off the right edge) */
+function recLandQ(){const n=[...recFg].sort((a,b)=>a.x-b.x)[0]; if(!n)return .06; const A=W*1.04,B=-recWF-50, x06=lerp(A,B,.06)+n.x, want=Math.min(x06,W-30-n.w); return clamp((want-n.x-A)/(B-A),.02,.5)}
+document.querySelectorAll("[data-go]").forEach(a=>a.addEventListener("click",e=>{e.preventDefault();const g=a.dataset.go,h=HASH[g];
+  if(dIdx!=null){const p=detPushed;closeDetail(true);setHash(h,!p)}else setHash(h,true); goSec(g)}));
+addEventListener("popstate",()=>{const r=parseHash();
+  if(r.det!=null){if(dIdx!==r.det){if(dIdx==null&&navOn!=="work")goSec("work",true);openDetail(r.det,true)}return}
+  if(dIdx!=null){closeDetail(true);if(r.sec==="work"||r.sec==null)return}
+  if(r.sec)goSec(r.sec)});
+/* keyboard: Tab walks the story in reading order, from the nav into Work, QDSAC, each Activity star,
+   the translated notes and Contact. A stop that is off screen brings its scene in first */
+function kbStops(){
+  const L=[...stage.querySelectorAll("#cap a"),...cards.map(c=>c.el),...stage.querySelectorAll("#club a"),...stage.querySelectorAll("#act .star")];
+  recStops().forEach(t=>L.push(t.el));
+  return L.concat([...stage.querySelectorAll("#contact a")]);
+}
+function recQOf(n){const fg=n.tier==="fg", A=fg?W*1.04:W*.84, B=fg?-recWF-50:-recWB+W*.14, w=fg?n.w:n.w*bgScale; return clamp((W/2-n.x-w/2-A)/(B-A),.02,.98)}
+function recStops(){const L=[]; recNotes.forEach(n=>{const el=n.tier==="bg"?n.el:n.el.querySelector(".orig"); if(el)L.push({el,n,q:recQOf(n)})}); return L.sort((a,b)=>a.q-b.q)}
+function kbShow(t){
+  const max=document.documentElement.scrollHeight-innerHeight, top=c=>scrollTo({top:Math.round(max*c),behavior:"auto"});
+  const stars=[...stage.querySelectorAll("#act .star")], si=stars.indexOf(t), note=recNotes.find(n=>n.el.contains(t));
+  if(focusNote&&!focusNote.el.contains(t))setFocus(null);
+  if(si>=0)top(rOfS(AP0()+((si+.3)/stars.length)*(AP1()-AP0())));
+  else if(note)top((VSH+RV*recQOf(note))/TOTV);
+  else{const sec=t.closest(".card,#cap")?"work":t.closest("#club")?"club":"contact"; if(sec!==navOn)goSec(sec,true)}
+  readScroll(); rC=rT; cur=sOfR(rC); recQ=qOfR(rC); lastSky=-9; render(cur); wake();
+  t.focus({preventScroll:true});
+}
+addEventListener("keydown",e=>{
+  if(e.key!=="Tab"||dIdx!=null||e.altKey||e.ctrlKey||e.metaKey)return;
+  const a=document.activeElement, L=kbStops(), i=L.indexOf(a), lastNav=navAs[navAs.length-1];
+  let t=null;
+  if(i>=0){ if(i===0&&e.shiftKey){e.preventDefault();lastNav.focus();return} t=L[i+(e.shiftKey?-1:1)] }
+  else if(a===lastNav&&!e.shiftKey)t=L[0];
+  if(!t)return; e.preventDefault(); kbShow(t);
+},true);
+let rz,booted=false,lastRW=innerWidth,lastRH=innerHeight; const coarse=matchMedia("(pointer:coarse)").matches;
+if(typeof ResizeObserver!=="undefined"){const ro=new ResizeObserver(()=>{if(!booted)return;const cw=stage.clientWidth,ch=stage.clientHeight;if(cw>0&&ch>0&&(cw!==W||ch!==stageH)){clearTimeout(rz);rz=setTimeout(()=>{layout();readScroll();render(cur)},60)}});ro.observe(stage)}
+addEventListener("resize",()=>{if(!booted)return;clearTimeout(rz);rz=setTimeout(()=>{
+  /* on a phone the address bar sliding in and out only changes the height a little: keep the scene as it is, just re-read the scroll */
+  /* the stage is sized to the large viewport, so a phone's address bar sliding leaves it alone; only a real size change re-lays the scene */
+  if(fineP?(document.documentElement.clientWidth!==lastRW||innerHeight!==lastRH):(stage.clientWidth!==W||stage.clientHeight!==stageH)){lastRW=document.documentElement.clientWidth;lastRH=innerHeight;layout()}
+  readScroll()},120)});
+/* start as soon as fonts are in, but never wait on a slow font longer than ~1.8s: lay out with what we have, and re-lay once the font lands */
+const fontsIn=document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve();
+fontsIn.then(()=>{if(booted){layout();readScroll()}});
+Promise.race([fontsIn,new Promise(r=>setTimeout(r,1800))]).then(()=>{
+  if(booted)return;booted=true;
+  layout();
+  ["#glow","#tint","#grain","#scrim","#fx","#qdw","#letters","#hero","#hint","#pnote","#about","#bridge1","#bridge2","#mark","#colophon"].forEach(q=>{const e=document.querySelector(q);if(e)e.setAttribute("aria-hidden","true")});
+  stage.querySelectorAll(":scope>canvas,:scope>.paper:not(.card),:scope>.dot,:scope>.qcap").forEach(e=>e.setAttribute("aria-hidden","true"));readScroll();rC=rT;cur=sOfR(rC);recQ=qOfR(rC);
+  /* project screenshots live in /img; fetch them quietly once the page has settled */
+  setTimeout(()=>{const go=()=>Object.values(SHOTS).forEach(v=>loadShot(v.src)); "requestIdleCallback" in window?requestIdleCallback(go,{timeout:4000}):go()},2500);
+  /* arriving on an address like #act or #work/celk: start there (a reload of a section keeps the browser's own scroll) */
+  const r0=parseHash(), nav0=(performance.getEntriesByType&&performance.getEntriesByType("navigation")[0])||{};
+  if(r0.sec&&r0.sec!=="top"&&!(nav0.type==="reload"&&r0.det==null)){goSec(r0.sec,true);readScroll();rC=rT;cur=sOfR(rC);recQ=qOfR(rC)}
+  if(r0.det!=null)requestAnimationFrame(()=>requestAnimationFrame(()=>openDetail(r0.det,true)));
+  if(!reduce&&target<.012){intro.on=true;intro.t0=performance.now();intro.m=[0,0,0,0,0,0];stage.classList.add("intro")}
+  render(cur);requestAnimationFrame(()=>{window.__pyheReady=1;stage.classList.add("ready");tick(performance.now())})});
+window.__detail=i=>{if(i==null)closeDetail();else openDetail(i)};
+window.__seek=s=>{intro.on=false;intro.m=[1,1,1,1,1,1];stage.classList.remove("intro");cur=target=s;rT=rC=rOfS(s);recQ=qOfR(rC);lastSky=-9;render(s);const p=storyP(s);if(p>.76)drawParticles(p,performance.now(),s);else fc.clearRect(0,0,W,H)};
+window.__seekP=p=>__seek(sOf(p));
+window.__seekQ=q=>{intro.on=false;intro.m=[1,1,1,1,1,1];stage.classList.remove("intro");rT=rC=(VSH+RV*q)/TOTV;cur=target=SH;recQ=q;lastSky=-9;render(cur);drawParticles(storyP(cur),performance.now(),cur)};
+window.__intro=ms=>{intro.t0=performance.now()-ms};
+}

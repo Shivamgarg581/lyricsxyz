@@ -26,7 +26,10 @@ body {
   background: #aebbe8;
   color: var(--ink);
   -webkit-font-smoothing: antialiased;
-  overflow-x: hidden;
+}
+
+body {
+  overflow-x: clip;
 }
 
 /* Custom subtle scrollbar that never obscures the art */
@@ -45,6 +48,154 @@ body {
 
 ::-webkit-scrollbar-thumb:hover {
   background: rgba(238, 90, 44, 0.65);
+}
+
+/* Compositor-only ambient keyframes for per-song atmospheric backdrops */
+@keyframes rainFall {
+  0% {
+    transform: translate3d(0, -18vh, 0) rotate(12deg);
+    opacity: 0;
+  }
+  12% {
+    opacity: 1;
+  }
+  88% {
+    opacity: 0.9;
+  }
+  100% {
+    transform: translate3d(-14vw, 118vh, 0) rotate(12deg);
+    opacity: 0;
+  }
+}
+
+@keyframes rainFallHeavy {
+  0% {
+    transform: translate3d(0, -18vh, 0) rotate(17deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.85;
+  }
+  92% {
+    opacity: 0.78;
+  }
+  100% {
+    transform: translate3d(-24vw, 118vh, 0) rotate(17deg);
+    opacity: 0;
+  }
+}
+
+@keyframes petalDrift {
+  0% {
+    transform: translate3d(0, -12vh, 0) rotate(0deg);
+    opacity: 0;
+  }
+  14% {
+    opacity: 0.88;
+  }
+  50% {
+    transform: translate3d(38px, 48vh, 0) rotate(160deg);
+  }
+  88% {
+    opacity: 0.82;
+  }
+  100% {
+    transform: translate3d(-28px, 112vh, 0) rotate(320deg);
+    opacity: 0;
+  }
+}
+
+@keyframes lanternSway {
+  0%,
+  100% {
+    transform: rotate(-3.2deg) translateY(0);
+  }
+  50% {
+    transform: rotate(3.2deg) translateY(2px);
+  }
+}
+
+@keyframes moteFloat {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0);
+    opacity: 0.25;
+  }
+  50% {
+    transform: translate3d(12px, -22px, 0);
+    opacity: 0.85;
+  }
+}
+
+@keyframes rippleExpand {
+  0% {
+    transform: translate(-50%, -50%) scale(0.35);
+    opacity: 0.52;
+  }
+  100% {
+    transform: translate(-50%, -50%) scale(1.9);
+    opacity: 0;
+  }
+}
+
+@keyframes shimmerRibbon {
+  0%,
+  100% {
+    transform: translate3d(-4%, 0, 0) scaleY(1);
+    opacity: 0.16;
+  }
+  50% {
+    transform: translate3d(4%, 0, 0) scaleY(1.25);
+    opacity: 0.34;
+  }
+}
+
+@keyframes eqBounce {
+  0%,
+  100% {
+    transform: scaleY(0.35);
+  }
+  50% {
+    transform: scaleY(1);
+  }
+}
+
+@keyframes slowSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes auroraShift {
+  0%,
+  100% {
+    transform: translate3d(-4%, 0, 0) scaleY(1);
+    opacity: 0.42;
+  }
+  50% {
+    transform: translate3d(4%, -18px, 0) scaleY(1.16);
+    opacity: 0.68;
+  }
+}
+
+@keyframes sporeRise {
+  0% {
+    transform: translate3d(0, 12vh, 0);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.85;
+  }
+  80% {
+    opacity: 0.72;
+  }
+  100% {
+    transform: translate3d(16px, -110vh, 0);
+    opacity: 0;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {

@@ -90,6 +90,59 @@ export function formatTime(seconds: number): string {
   return `${String(m).padStart(2, '0')}:${String(r).padStart(2, '0')}`;
 }
 
+export type SongScript = 'latin' | 'devanagari' | 'malayalam';
+export type SongCardStyle =
+  | 'torn'
+  | 'minimal'
+  | 'parchment'
+  | 'glass-rain'
+  | 'ghazal'
+  | 'kasavu';
+
+export interface SongNavChapter {
+  id: SectionId;
+  label: string;
+  start: number;
+}
+
+export interface SongThemeConfig {
+  id: string;
+  script: SongScript;
+  scriptLabel: string;
+  fontFamily: string;
+  accent: string;
+  accentSoft: string;
+  accentOnDark: string;
+  cardStyle: SongCardStyle;
+  backdropMode:
+    | 'halftone-sky'
+    | 'midnight-rain'
+    | 'rose-dusk'
+    | 'monsoon-slate'
+    | 'mehfil-amber'
+    | 'kasavu-emerald';
+  motionPreset: 'kinetic' | 'velvet' | 'waltz' | 'storm' | 'letterpress' | 'rhythmic';
+  motionScale: number;
+  tiltScale: number;
+  swatch: [string, string, string];
+  tagline: string;
+}
+
+export interface SongConfig {
+  id: string;
+  title: string;
+  artist: string;
+  subtitle: string;
+  audioSrc?: string;
+  srtSrc?: string;
+  duration: number;
+  theme: SongThemeConfig;
+  skyKeyframes: SkyStop[];
+  sections: SongSection[];
+  navChapters: SongNavChapter[];
+  lines: LyricLine[];
+}
+
 /** Natural syllable splitter for romanized Hinglish words */
 export function splitSyllables(word: string): string[] {
   const clean = word.trim();
@@ -114,7 +167,22 @@ export function splitSyllables(word: string): string[] {
   return out;
 }
 
-export function syllableWeight(word: string): number {
+/**
+ * Script-safe highlight unit splitter:
+ * - Latin/Hinglish: splits into natural phonetic syllables
+ * - Devanagari/Malayalam: keeps the full word intact so ligatures & matras never detach
+ */
+export function splitWordUnits(word: string, script: SongScript = 'latin'): string[] {
+  const clean = word.trim();
+  if (!clean) return [];
+  if (script !== 'latin') return [clean];
+  return splitSyllables(clean);
+}
+
+export function syllableWeight(word: string, script: SongScript = 'latin'): number {
+  if (script !== 'latin') {
+    return Math.max(1.2, word.trim().length * 0.42);
+  }
   const syls = splitSyllables(word);
   return Math.max(1, syls.length * 0.8 + word.length * 0.14);
 }
